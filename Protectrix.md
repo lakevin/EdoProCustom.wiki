@@ -327,7 +327,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     <table>
         <tr>
             <td valign="center">
-                <h3>Opening Hand</h3>
+                Opening Hand
             </td>
             <td align="center">
                 <img src="https://s3.duellinksmeta.com/cards/60c2b3aaa0e24f2d54a51fd1_w360.webp" height=95px width=65px>
@@ -353,7 +353,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             <td colspan="2"></td>
         </tr>
         <tr>
-            <td><h3>Step 1</h3></td>
+            <td>Step 1</td>
             <td align="center">
                 <img src="https://s3.duellinksmeta.com/cards/62de2101e9066c4257aa9597_w360.webp" height=95px width=65px><br>
                 Special
@@ -375,7 +375,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             <td colspan="4"></td>
         </tr>
         <tr>
-            <td><h3>Step 2.1</h3></td>
+            <td>Step 2.1</td>
             <td align="center">
                 <img src="https://s3.duellinksmeta.com/cards/60c2b3aaa0e24f2d54a51fd1_w360.webp" height=95px width=65px><br>
                 Activate
@@ -397,7 +397,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             <td colspan="4"></td>
         </tr>
         <tr>
-            <td><h3>Step 2.2</h3></td>
+            <td>Step 2.2</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000014.jpg" height=95px width=65px><br>
                 Activate
@@ -426,7 +426,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             <td colspan="2"></td>
         </tr>
         <tr>
-            <td><h3>Step 3</h3></td>
+            <td>Step 3</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000003.jpg" height=95px width=65px><br>
                 Activate
@@ -448,7 +448,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             <td colspan="4">&nbsp;</td>
         </tr>
         <tr>
-            <td><h3>Step 4</h3></td>
+            <td>Step 4</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000003.jpg" height=95px width=65px><br>
                 Activate
@@ -483,7 +483,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             </td>
         </tr>
         <tr>
-            <td><h3>Step 5</h3></td>
+            <td>Step 5</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000003.jpg" height=95px width=65px><br>
                 Overlay
@@ -505,7 +505,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             <td colspan="4">&nbsp;</td>
         </tr>
         <tr>
-            <td><h3>Step 6</h3></td>
+            <td>Step 6</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000006.jpg" height=95px width=65px><br>
                 Activate
@@ -540,7 +540,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             </td>
         </tr>
         <tr>
-            <td><h3>Step 7</h3></td>
+            <td>Step 7</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000001.jpg" height=95px width=65px><br>
                 Link
@@ -569,7 +569,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             <td colspan="2">&nbsp;</td>
         </tr>
         <tr>
-            <td><h3>Step 8</h3></td>
+            <td>Step 8</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000015.jpg" height=95px width=65px><br>
                 Activate
@@ -598,7 +598,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             <td colspan="2">&nbsp;</td>
         </tr>
         <tr>
-            <td><h3>Step 9</h3></td>
+            <td>Step 9</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000015.jpg" height=95px width=65px><br>
                 Activate
@@ -613,7 +613,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             <td colspan="6">&nbsp;</td>
         </tr>
         <tr>
-            <td><h3>End Board</h3></td>
+            <td>End Board</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000018.jpg" height=95px width=65px><br>
                 To Hand
@@ -651,7 +651,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     <table>
         <tr>
             <td valign="center">
-                <h3>Opening Hand</h3>
+                Opening Hand
             </td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000001.jpg" height=95px width=65px>
@@ -671,7 +671,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             <td colspan="4"></td>
         </tr>
         <tr>
-            <td><h3>Step 1</h3></td>
+            <td>Step 1</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000014.jpg" height=95px width=65px><br>
                 Activate
@@ -686,7 +686,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             <td colspan="6"></td>
         </tr>
         <tr>
-            <td><h3>Step 2.1</h3></td>
+            <td>Step 2.1</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000001.jpg" height=95px width=65px><br>
                 Normal
@@ -708,7 +708,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             <td colspan="4"></td>
         </tr>
         <tr>
-            <td><h3>Step 2.2</h3></td>
+            <td>Step 2.2</td>
             <td align="center">
                 <img src="https://s3.duellinksmeta.com/cards/60c2b3aaa0e24f2d54a51fd1_w360.webp" height=95px width=65px><br>
                 Activate
@@ -738,7 +738,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
         </tr>
         <tr>
             <td>
-                <h3>Step 3</h3>
+                Step 3
             </td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000003.jpg" height=95px width=65px><br>
@@ -768,7 +768,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             <td colspan="2"></td>
         </tr>
         <tr>
-            <td><h3>Step 4</h3></td>
+            <td>Step 4</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000003.jpg" height=95px width=65px><br>
                 Overlay
@@ -798,7 +798,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
         </tr>
         <tr>
             <td>
-                <h3>Step 5</h3>
+                Step 5
             </td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000006.jpg" height=95px width=65px><br>
@@ -834,7 +834,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             </td>
         </tr>
         <tr>
-            <td><h3>Step 6</h3></td>
+            <td>Step 6</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000002.jpg" height=95px width=65px><br>
                 Overlay
@@ -864,7 +864,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
         </tr>
         <tr>
             <td>
-                <h3>Step 7</h3>
+                Step 7
             </td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000006.jpg" height=95px width=65px><br>
@@ -895,15 +895,15 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
         </tr>
     </table>
     <br>
-    <h3>In this situation you have multiple options</h3>
+    In this situation you have multiple options
     <ol type="A">
-        <li><h3>Special Summon 3rd "Protectrix Laserblade" and Fusion Summon "Protectrix Zerastia"</h3></li>
-        <li><h3>Fusion Summon into "Protectrix Walkyria" to going into "Protectrix CR-Suit Apocalyptic"</h3></li>
+        <li>Special Summon 3rd "Protectrix Laserblade" and Fusion Summon "Protectrix Zerastia"</li>
+        <li>Fusion Summon into "Protectrix Walkyria" to going into "Protectrix CR-Suit Apocalyptic"</li>
     </ol>
     <br>
      <table>
         <tr>
-            <td><h3>End Board A</h3></td>
+            <td>End Board A</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000018.jpg" height=95px width=65px><br>
                 To Hand
@@ -941,7 +941,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     <br>
     <table>
         <tr>
-            <td><h3>End Board B</h3></td>
+            <td>End Board B</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000019.jpg" height=95px width=65px><br>
                 Hand -1
@@ -978,7 +978,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     <table>
         <tr>
             <td valign="center">
-                <h3>Opening Hand</h3>
+                Opening Hand
             </td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000001.jpg" height=95px width=65px>
@@ -998,7 +998,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             <td colspan="4"></td>
         </tr>
         <tr>
-            <td><h3>Step 1.1</h3></td>
+            <td>Step 1.1</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000001.jpg" height=95px width=65px><br>
                 Normal
@@ -1033,7 +1033,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             </td>
         </tr>
          <tr>
-            <td><h3>Step 1.2</h3></td>
+            <td>Step 1.2</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000014.jpg" height=95px width=65px><br>
                 Activate
@@ -1054,7 +1054,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
             <td colspan="4"></td>
         </tr>
         <tr>
-            <td><h3>Step 1.3</h3></td>
+            <td>Step 1.3</td>
             <td align="center">
                 <img src="https://s3.duellinksmeta.com/cards/60c2b3aaa0e24f2d54a51fd1_w360.webp" height=95px width=65px><br>
                 Activate
@@ -1076,7 +1076,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
         </tr>
         <tr>
             <td>
-                <h3>Step 2</h3>
+                Step 2
             </td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000001.jpg" height=95px width=65px><br>
@@ -1093,7 +1093,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
         </tr>
         <tr>
             <td>
-                <h3>Step 3</h3>
+                Step 3
             </td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000007.jpg" height=95px width=65px><br>
@@ -1116,11 +1116,11 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
         </tr>
     </table>
     <br>
-    <h3>If you have any Level 4 Protectrix monster in your hand, you can Special Summon it by banishing "Protectrix Rampage".</h3>
+    If you have any Level 4 Protectrix monster in your hand, you can Special Summon it by banishing "Protectrix Rampage".
     <br>
     <table>
     <tr>
-        <td><h3>Step 4</h3></td>
+        <td>Step 4</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000003.jpg" height=95px width=65px><br>
                 Activate
@@ -1143,7 +1143,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
         </tr>
         <tr>
             <td>
-                <h3>Step 5</h3>
+                Step 5
             </td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000007.jpg" height=95px width=65px><br>
@@ -1167,7 +1167,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
         </tr>
         <tr>
             <td>
-                <h3>Step 6</h3>
+                Step 6
             </td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000006.jpg" height=95px width=65px><br>
@@ -1204,7 +1204,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
         </tr>
         <tr>
             <td>
-                <h3>Step 7.1</h3>
+                Step 7.1
             </td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000001.jpg" height=95px width=65px><br>
@@ -1228,7 +1228,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
         </tr>
         <tr>
             <td>
-                <h3>Step 7.2</h3>
+                Step 7.2
             </td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000001.jpg" height=95px width=65px><br>
