@@ -526,7 +526,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
                 =>
             </td>
             <td align="center">
-                <img src="./img/placeholder.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/placeholder.jpg" height=95px width=65px><br>
                 Draw/Return
             </td>
             <td align="center">
@@ -583,7 +583,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
                 +
             </td>
             <td align="center">
-                <img src="./img/placeholder.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/placeholder.jpg" height=95px width=65px><br>
                 <sup><sub>Psychic monster</sub></sup>
             </td>
             <td align="center">
@@ -605,7 +605,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
                 =>
             </td>
             <td align="center">
-                <img src="./img/placeholder.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/placeholder.jpg" height=95px width=65px><br>
                 Draw +1
             </td>
             <td colspan="6">&nbsp;</td>
@@ -820,7 +820,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
                 =>
             </td>
             <td align="center">
-                <img src="./img/placeholder.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/placeholder.jpg" height=95px width=65px><br>
                 Draw/Return
             </td>
             <td align="center">
@@ -1026,7 +1026,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
                 +
             </td>
             <td align="center">
-                <img src="./img/placeholder.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/placeholder.jpg" height=95px width=65px><br>
                 Destroy <sup><sub>(Oponnent)</sub></sup>
             </td>
         </tr>
@@ -1189,7 +1189,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
                 =>
             </td>
             <td align="center">
-                <img src="./img/placeholder.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/placeholder.jpg" height=95px width=65px><br>
                 Draw/Return
             </td>
             <td align="center">
@@ -1254,4 +1254,4 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
 <br>
 
 ## Example Decks
-<img src="./img/protectrix-deck-example-1.png">
+<img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/protectrix-deck-example-1.png">
