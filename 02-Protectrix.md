@@ -16,60 +16,45 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
 <details>
 <summary>Show / Hide</summary>
 
-<table>
+<table><tr><td width=1080px>
 <h4>Protectrix Claymore</h4>
 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000001.jpg" height=137px width=94px>
 <p>It's the <b>one card combo</b> of the deck. When <b>[Summoned]</b> its milling <b>Protectrix</b> Trap Cards. When <b>[Destroyed]</b> its Special Summon 1 Level 4 <b>Protectrix</b> monster from Deck.</p>
-<p>Amount: 3x</p>
+<p>Suggested Amount: 3x</p>
 <br>
 <h4>Protectrix Halberd</h4>
 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000002.jpg" height=137px width=94px>
 <p>This card is an extender and can <b>[Special Summon]</b> itself by banishing 1 <b>Protectrix</b> Trap card from GY. When <b>[Destroyed]</b>: add to hand 1 "Protectrix" monster from the GY.</p>
-<p>Amount: 0-1x</p>
+<p>Suggested Amount: 0-1x</p>
 <br>
-            <td align="center">3x</td>
-        </tr>
-        <tr>
-            <td><img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000002.jpg" height=137px width=94px></td>
-            <td>Protectrix Halberd</td>
-            <td>
-                This card is an extender and can <b>[Special Summon]</b> itself by banishing 1 <b>Protectrix</b> Trap card from GY. When <b>[Destroyed]</b>: add to hand 1 "Protectrix" monster from the GY.
-            </td>
-            <td align="center">0-1x</td>
-        </tr>
-        <tr>
-            <td><img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000003.jpg" height=137px width=94px></td>
-            <td>Protectrix Pendulum</td>
-            <td>
-                This card is an extender and can <b>[Special Summon]</b> itself by banishing 1 <b>Protectrix</b> Trap card from GY. Also this card can destroy 1 face-up card you control to <b>[Search]</b> and Set a <b>Protectrix</b> Trap card from your deck. This effect is important to trigger <b>[Destroyed]</b> effects.</li>
-            </td>
-            <td align="center">2-3x</td>
-        </tr>
-        <tr>
-            <td><img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000004.jpg" height=137px width=94px></td>
-            <td>Protectrix Musket</td>
-            <td>
-                This card is an extender: It can be <b>[Special Summon]</b> (from hand) by banishing 2 <b>Protectrix</b> Trap card from GY. This card can banish monster cards with interuption or negation effects temporary. Also it can attack directly, but the damage is halved. Hard to summon so 1-2 copies are fine.
-            </td>
-            <td align="center">1-2x</td>
-        </tr>
-        <tr>
-            <td><img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000007.jpg" height=137px width=94px></td>
-            <td>Protectrix Sythe</td>
-            <td>
-                This card can also <b>[Special Summon]</b> itself by banishing 1 <b>Protectrix</b> Trap card from GY. One of the key cards in this deck, which can revive Level 4 or lower <b>Protectrix</b> Monster cards from the GY. The downside of this card is, that it locks you to Special Summon only <b>Protectrix</b> monsters for the rest of this turn. So be careful, when playing other archetypes with it.
-            </td>
-            <td align="center">3x</td>
-        </tr>
-        <tr>
-            <td><img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000008.jpg" height=137px width=94px></td>
-            <td>Protectrix Spear</td>
-            <td>
-                Like the other <b>Protectrix</b> monsters, this card can <b>[Special Summon]</b> itself (1 Trap Card). This card is also a key card in this archetype, because it let you draw cards and <b>[Search]</b> all important <b>Protectrix</b> Spell Cards, including the Fusion Spell or the Field Spell.
-            </td>
-            <td align="center">3x</td>
-        </tr>
-    </table>
+<h4>Protectrix Pendulum</h4>
+<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000003.jpg" height=137px width=94px>
+<p>This card is an extender and can [Special Summon] itself by banishing 1 Protectrix Trap card from GY. Also this card can destroy 1 face-up card you control to [Search] and Set a Protectrix Trap card from your deck. This effect is important to trigger [Destroyed] effects.</p>
+<p>Suggested Amount: 2-3x</p>
+<br>
+<h4>Protectrix Musket</h4>
+<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000004.jpg" height=137px width=94px>
+<p>This card is an extender: It can be [Special Summon] (from hand) by banishing 2 Protectrix Trap card from GY. This card can banish monster cards with interuption or negation effects temporary. Also it can attack directly, but the damage is halved.</p>
+<p>Suggested Amount: 0-1x</p>
+<br>
+<h4>Protectrix Sythe</h4>
+<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000007.jpg" height=137px width=94px>
+<p>This card is an extender and can <b>[Special Summon]</b> itself by banishing 1 <b>Protectrix</b> Trap card from GY. When <b>[Destroyed]</b>: add to hand 1 "Protectrix" monster from the GY.</p>
+<p>Suggested Amount: 2-3x</p>
+<br>
+<h4>Protectrix Spear</h4>
+<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000008.jpg" height=137px width=94px>
+<p>This card is an extender and can <b>[Special Summon]</b> itself by banishing 1 <b>Protectrix</b> Trap card from GY. When <b>[Destroyed]</b>: add to hand 1 "Protectrix" monster from the GY.</p>
+<p>Suggested Amount: 3x</p>
+<br>
+<h4>Protectrix Greatsword</h4>
+<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000023.jpg" height=137px width=94px>
+<p>① If you control no monsters, you can Special Summon this card (from your hand). You can only Special Summon "Protectrix Greatsword" once per turn this way.
+② (Quick Effect) You can Tribute this card; reveal 3 "Protectrix" Trap cards with different names from your Deck, your opponent randomly add 1 of them to your hand, and send the rest to the Graveyard.
+③ If this card is destroyed: You can add 1 "Protectrix" monster from your Deck to your hand, except "Protectrix Greatsword".
+You can only use effect ② and ③ of "Protectrix Greatsword" once per turn.</p>
+<p>Suggested Amount: 3x</p> 
+</td></tr></table>
 </details>
 
 <br>
