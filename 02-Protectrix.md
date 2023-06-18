@@ -1,8 +1,9 @@
 ## Table of Contents  
 1. [Description](#description)
-2. [Cards](#cards)
-3. [Combos](#combos)
-4. [Example Decks](#example-decks)
+2. [Personal Deck Rating](#personal-deck-rating)
+3. [Cards](#cards)
+4. [Combos](#combos)
+5. [Example Decks](#example-decks)
 
 <br>
 
