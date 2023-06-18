@@ -248,8 +248,7 @@ You can only use effect ② and ③ of "Protectrix Greatsword" once per turn.</p
 <img src="https://s3.duellinksmeta.com/cards/62de2101e9066c4257aa959b_w360.webp" height=137px width=94px>
 <img src="https://s3.duellinksmeta.com/cards/63290d97d4dd6c3fea9b6d9a_w360.webp" height=137px width=94px>
 <img src="https://s3.duellinksmeta.com/cards/62de2101e9066c4257aa959a_w360.webp" height=137px width=94px>
-<img src="https://s3.duellinksmeta.com/cards/63290d97d4dd6c3fea9b6d9a_w360.webp" height=137px width=94px>
-<img src="https://s3.duellinksmeta.com/cards/62de2101e9066c4257aa959a_w360.webp" height=137px width=94px>
+<img src="https://s3.duellinksmeta.com/cards/63290d97d4dd6c3fea9b6d96_w360.webp" height=137px width=94px>
 <p>Kashtira Engine for alternative plays and interruption.</p>
 
 </td></tr></table>
