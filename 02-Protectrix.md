@@ -7,7 +7,16 @@
 <br>
 
 ## Description
-The **Protectrix** archetype is centered on milling Trap Cards from the player's Deck to trigger powerful effects. All Main Deck **Protectrix** monsters can Special Summon itself from the hand, by banishing a number of **Protectrix** Trap Cards from the Graveyard, except "Protectrix Claymore". Moreover most of the **Protectrix** monsters have trigger effects, when they are destroyed. The Extra Deck is focused to perform Fusion and Xyz Summons, but can be extented by Link and Synchro monsters.
+The **Protectrix** archetype is centered on milling Trap Cards from the player's Deck to trigger powerful effects. All Main Deck **Protectrix** monsters can Special Summon itself from the hand, by banishing a number of **Protectrix** Trap Cards from the Graveyard, except "Protectrix Claymore". Moreover most of the **Protectrix** monsters have trigger effects, when they are destroyed. The Extra Deck is focused to perform Fusion and Xyz Summons, but can be extented by generic Link and Synchro monsters.
+
+<br>
+
+## Personal Deck Rating
+`Consistency: ★★★★☆` _high_<br>
+`Offensive:   ★★★★☆` _high_<br>
+`Defensive:   ★★★★★` _very high_<br>
+`Difficulty:  ★★☆☆☆` _low_<br>
+`Recovery:    ★★★☆☆` _medium_<br>
 
 <br>
 
