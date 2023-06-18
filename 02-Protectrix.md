@@ -14,20 +14,19 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
 ## Cards
 ### **Core Monsters**
 <details>
-    <summary>Show / Hide</summary>
-    <table>
-        <tr>
-            <th width=120px>Image</th>
-            <th width=200px>Card name</th>
-            <th>Description</th>
-            <th align="center">Amount</th>
-        </tr>
-        <tr>
-            <td><img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000001.jpg" height=137px width=94px></td>
-            <td>Protectrix Claymore</td>
-            <td>
-                It's the <b>one card combo</b> of the deck. When <b>[Summoned]</b> its milling <b>Protectrix</b> Trap Cards. When <b>[Destroyed]</b> its Special Summon 1 Level 4 <b>Protectrix</b> monster from Deck.
-            </td>
+<summary>Show / Hide</summary>
+
+<table>
+<h4>Protectrix Claymore</h4>
+<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000001.jpg" height=137px width=94px>
+<p>It's the <b>one card combo</b> of the deck. When <b>[Summoned]</b> its milling <b>Protectrix</b> Trap Cards. When <b>[Destroyed]</b> its Special Summon 1 Level 4 <b>Protectrix</b> monster from Deck.</p>
+<p>Amount: 3x</p>
+<br>
+<h4>Protectrix Halberd</h4>
+<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000002.jpg" height=137px width=94px>
+<p>This card is an extender and can <b>[Special Summon]</b> itself by banishing 1 <b>Protectrix</b> Trap card from GY. When <b>[Destroyed]</b>: add to hand 1 "Protectrix" monster from the GY.</p>
+<p>Amount: 0-1x</p>
+<br>
             <td align="center">3x</td>
         </tr>
         <tr>
