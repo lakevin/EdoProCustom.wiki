@@ -17,54 +17,54 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     <summary>Show / Hide</summary>
     <table>
         <tr>
-            <th width=200px>Card name</th>
             <th width=120px>Image</th>
-            <th>Usage</th>
+            <th width=200px>Card name</th>
+            <th>Description</th>
             <th align="center">Amount</th>
         </tr>
         <tr>
-            <td>Protectrix Claymore</td>
             <td><img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000001.jpg" height=137px width=94px></td>
+            <td>Protectrix Claymore</td>
             <td>
                 It's the <b>one card combo</b> of the deck. When <b>[Summoned]</b> its milling <b>Protectrix</b> Trap Cards. When <b>[Destroyed]</b> its Special Summon 1 Level 4 <b>Protectrix</b> monster from Deck.
             </td>
             <td align="center">3x</td>
         </tr>
         <tr>
-            <td>Protectrix Halberd</td>
             <td><img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000002.jpg" height=137px width=94px></td>
+            <td>Protectrix Halberd</td>
             <td>
                 This card is an extender and can <b>[Special Summon]</b> itself by banishing 1 <b>Protectrix</b> Trap card from GY. When <b>[Destroyed]</b>: add to hand 1 "Protectrix" monster from the GY.
             </td>
             <td align="center">0-1x</td>
         </tr>
         <tr>
-            <td>Protectrix Pendulum</td>
             <td><img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000003.jpg" height=137px width=94px></td>
+            <td>Protectrix Pendulum</td>
             <td>
                 This card is an extender and can <b>[Special Summon]</b> itself by banishing 1 <b>Protectrix</b> Trap card from GY. Also this card can destroy 1 face-up card you control to <b>[Search]</b> and Set a <b>Protectrix</b> Trap card from your deck. This effect is important to trigger <b>[Destroyed]</b> effects.</li>
             </td>
             <td align="center">2-3x</td>
         </tr>
         <tr>
-            <td>Protectrix Musket</td>
             <td><img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000004.jpg" height=137px width=94px></td>
+            <td>Protectrix Musket</td>
             <td>
                 This card is an extender: It can be <b>[Special Summon]</b> (from hand) by banishing 2 <b>Protectrix</b> Trap card from GY. This card can banish monster cards with interuption or negation effects temporary. Also it can attack directly, but the damage is halved. Hard to summon so 1-2 copies are fine.
             </td>
             <td align="center">1-2x</td>
         </tr>
         <tr>
-            <td>Protectrix Sythe</td>
             <td><img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000007.jpg" height=137px width=94px></td>
+            <td>Protectrix Sythe</td>
             <td>
                 This card can also <b>[Special Summon]</b> itself by banishing 1 <b>Protectrix</b> Trap card from GY. One of the key cards in this deck, which can revive Level 4 or lower <b>Protectrix</b> Monster cards from the GY. The downside of this card is, that it locks you to Special Summon only <b>Protectrix</b> monsters for the rest of this turn. So be careful, when playing other archetypes with it.
             </td>
             <td align="center">3x</td>
         </tr>
         <tr>
-            <td>Protectrix Spear</td>
             <td><img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000008.jpg" height=137px width=94px></td>
+            <td>Protectrix Spear</td>
             <td>
                 Like the other <b>Protectrix</b> monsters, this card can <b>[Special Summon]</b> itself (1 Trap Card). This card is also a key card in this archetype, because it let you draw cards and <b>[Search]</b> all important <b>Protectrix</b> Spell Cards, including the Fusion Spell or the Field Spell.
             </td>
