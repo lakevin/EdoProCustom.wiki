@@ -16,8 +16,8 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
 `Consistency: ★★★★☆` _high_<br>
 `Offensive:   ★★★★☆` _high_<br>
 `Defensive:   ★★★★★` _very high_<br>
-`Difficulty:  ★★☆☆☆` _easy_<br>
 `Recovery:    ★★★★☆` _high_<br>
+`Difficulty:  ★★☆☆☆` _easy_<br>
 
 <br>
 
