@@ -15,7 +15,7 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
 ## Personal Deck Rating
 `Consistency: ★★★☆☆` _medium_<br>
 `Offensive:   ★★★★☆` _high_<br>
-`Defensive:   ★★☆☆☆` _low_<br>
+`Defensive:   ★★★☆☆` _medium_<br>
 `Difficulty:  ★★☆☆☆` _easy_<br>
 `Recovery:    ★★☆☆☆` _low_<br>
 
@@ -122,6 +122,20 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000019.jpg" height=137px width=94px>
 <p>[Destroy] When banished non-target destruction.</p>
 <p><b>Suggested Amount: 1x</b></p>
+
+<br>
+
+<p><b>March Hare, Grimm Chain of the Abyss</b></p>
+<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000027.jpg" height=137px width=94px>
+<p>[Banish] own "Contractor" monsters temporary to protect them. Can Special Summon itself when a monster you control is destroyed.</p>
+<p><b>Suggested Amount: 0-1x</b></p>
+
+<br>
+
+<p><b>Dormouse, Grimm Chain of the Abyss</b></p>
+<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000028.jpg" height=137px width=94px>
+<p>[Stall] Can save you from lethal damage and help to recover when lossing the board.</p>
+<p><b>Suggested Amount: 1-2x</b></p>
 
 </td></tr></table>
 </details>
@@ -232,6 +246,13 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
     This card can [Destroy] monsters during Damage Step and [Special Summons] monsters banished monsters and change its Level to 9. Which helps to Summon "The Intention of the Abyss". A Xyz monster which uses this card as material obtain the effect to negates all effects of Special Summoned monsters, except they were banished before.
 </p>
 <p><b>Suggested Amount: 0-1x</b></p>
+
+<br>
+
+<p><b>Oz the B-Rabbit, Grimm Chain of the Abyss</b></p>
+<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000029.jpg" height=137px width=94px>
+<p> [Searcher] for "Grimm Chain" Ritual Spell cards. Also this card helps to banish cards from your Deck or GY.</p>
+<p><b>Suggested Amount: 2x</b></p>
 
 </td></tr></table>
 </details>
