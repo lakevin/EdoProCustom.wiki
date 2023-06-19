@@ -16,8 +16,8 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
 `Consistency: ★★★☆☆` _medium_<br>
 `Offensive:   ★★★★☆` _high_<br>
 `Defensive:   ★★★☆☆` _medium_<br>
-`Difficulty:  ★★☆☆☆` _easy_<br>
 `Recovery:    ★★☆☆☆` _low_<br>
+`Difficulty:  ★★☆☆☆` _easy_<br>
 
 <br>
 
