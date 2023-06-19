@@ -16,8 +16,8 @@ The **Draconier** archetype uses [Pendulum Summon](https://yugioh.fandom.com/wik
 `Consistency: ★★★★☆` _high_<br>
 `Offensive:   ★★★★★` _very high_<br>
 `Defensive:   ★★★☆☆` _medium_<br>
-`Difficulty:  ★★★★☆` _hard_<br>
 `Recovery:    ★★★☆☆` _medium_<br>
+`Difficulty:  ★★★★☆` _hard_<br>
 
 <br>
 
