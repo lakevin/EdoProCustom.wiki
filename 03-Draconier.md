@@ -15,9 +15,9 @@ The **Draconier** archetype uses [Pendulum Summon](https://yugioh.fandom.com/wik
 ## Personal Deck Rating
 `Consistency: ★★★★☆` _high_<br>
 `Offensive:   ★★★★★` _very high_<br>
-`Defensive:   ★★★☆☆` _medium_<br>
+`Defensive:   ★★★★☆` _high_<br>
 `Recovery:    ★★★☆☆` _medium_<br>
-`Difficulty:  ★★★★☆` _hard_<br>
+`Simplicity:  ★★☆☆☆` _hard_<br>
 
 <br>
 
