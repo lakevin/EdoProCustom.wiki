@@ -13,9 +13,9 @@ The "Cosmoverse" main cards have the ability to equip a "Cosmo Queen" monster. T
 <br>
 
 ## Personal Deck Rating
-`Consistency: ★★★☆☆` _medium_<br>
+`Consistency: ★★☆☆☆` _low_<br>
 `Offensive:   ★★★☆☆` _medium_<br>
-`Defensive:   ★★★★☆` _high_<br>
+`Defensive:   ★★★☆☆` _medium_<br>
 `Recovery:    ★★☆☆☆` _low_<br>
 `Simplicity:  ★★★★☆` _easy_<br>
 
