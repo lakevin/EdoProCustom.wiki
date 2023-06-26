@@ -295,8 +295,8 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
 <br>
 
 ## Combos
-<!--<details>
-    <summary>Combo #1</summary>
+<details>
+    <summary>Combo #1 - Contractor's Pandora</summary>
     <table>
         <tr>
             <td valign="center">
@@ -309,7 +309,8 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
                 +
             </td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000007.jpg" height=95px width=65px>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000024.jpg" height=95px width=65px><br>
+                <sup>Any Ritual monster</sup>
             </td>
             <td colspan="6"></td>
         </tr>
@@ -330,8 +331,8 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
                 +
             </td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000002.jpg" height=95px width=65px><br>
-                Special
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/placeholder.jpg" height=95px width=65px><br>
+                <sup>Special any monster</sup>
             </td>
             <td colspan="4"></td>
         </tr>
@@ -345,14 +346,43 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
                 =>
             </td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000024.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000016.jpg" height=95px width=65px><br>
                 Search
+            </td>
+            <td align="center">
+                =>
+            </td>
+            <td align="center">
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000016.jpg" height=95px width=65px><br>
+                Special
+            </td>
+            <td colspan="6">&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Step 3</td>
+            <td align="center">
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000001.jpg" height=95px width=65px><br>
+                Overlay
             </td>
             <td align="center">
                 +
             </td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000002.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000016.jpg" height=95px width=65px><br>
+                Overlay
+            </td>
+            <td align="center">
+                =>
+            </td>
+            <td align="center">
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000029.jpg" height=95px width=65px><br>
+                Special
+            </td>
+            <td align="center">
+                Then
+            </td>
+            <td align="center">
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000029.jpg" height=95px width=65px><br>
                 Activate
             </td>
             <td align="center">
@@ -362,10 +392,9 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000006.jpg" height=95px width=65px><br>
                 Search
             </td>
-            <td colspan="2">&nbsp;</td>
         </tr>
         <tr>
-            <td>Step 3</td>
+            <td>Step 4</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000006.jpg" height=95px width=65px><br>
                 Activate
@@ -400,7 +429,7 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
             </td>
         </tr>
         <tr>
-            <td>Step 4</td>
+            <td>Step 5</td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000016.jpg" height=95px width=65px><br>
                 Activate
@@ -441,46 +470,6 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000012.jpg" height=95px width=65px><br>
                 Banish
             </td>
-            <td colspan="4">&nbsp;</td>
-        </tr>
-        <tr>
-            <td>Current Board</td>
-            <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000001.jpg" height=95px width=65px>
-            </td>
-            <td align="center">
-                +
-            </td>
-            <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000002.jpg" height=95px width=65px>
-            </td>
-            <td align="center">
-                +
-            </td>
-            <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000017.jpg" height=95px width=65px>
-            </td>
-            <td align="center">
-                +
-            </td>
-            <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000024.jpg" height=95px width=65px>
-            </td>
-            <td colspan="2">&nbsp;</td>
-        </tr>
-        <tr>
-            <td>Step 5</td>
-            <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000007.jpg" height=95px width=65px><br>
-                Activate
-            </td>
-            <td align="center">
-                =>
-            </td>
-            <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000018.jpg" height=95px width=65px><br>
-                Special
-            </td>
             <td colspan="6">&nbsp;</td>
         </tr>
         <tr>
@@ -508,73 +497,37 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
         <tr>
             <td>Step 7</td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000001.jpg" height=95px width=65px><br>
-                Synchro
-            </td>
-            <td align="center">
-                +
-            </td>
-            <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000017.jpg" height=95px width=65px><br>
-                Synchro
-            </td>
-            <td align="center">
-                +
-            </td>
-            <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000018.jpg" height=95px width=65px><br>
-                Synchro
-            </td>
-            <td align="center">
-                +
-            </td>
-            <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000026.jpg" height=95px width=65px><br>
-                Special
-            </td>
-            <td colspan="2">&nbsp;</td>
-        </tr>
-        <tr>
-            <td>Step 8</td>
-            <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000024.jpg" height=95px width=65px><br>
-                Overlay
-            </td>
-            <td align="center">
-                +
-            </td>
-            <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000026.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000029.jpg" height=95px width=65px><br>
                 Overlay
             </td>
             <td align="center">
                 =>
             </td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000023.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000021.jpg" height=95px width=65px><br>
                 Special
             </td>
-            <td colspan="4">&nbsp;</td>
+            <td colspan="6">&nbsp;</td>
         </tr>
         <tr>
             <td>End Board</td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000023.jpg" height=95px width=65px><br>
-                Negate
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000021.jpg" height=95px width=65px><br>
+                <sup>Omni Banish</sup>
             </td>
             <td align="center">
                 +
             </td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000012.jpg" height=95px width=65px><br>
-                Negate
+                <sup>Monster Negate</sup>
             </td>
             <td align="center">
                 +
             </td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000007.jpg" height=95px width=65px><br>
-                Floodgate
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000024.jpg" height=95px width=65px><br>
+                <sup></sup>
             </td>
             <td colspan="4">&nbsp;</td>
         </tr>
@@ -584,7 +537,7 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
 <br>
 
 <details>
-    <summary>Combo #2</summary>
+    <summary>Combo #2 - Oz or Gil Starter</summary>
     <table>
         <tr>
             <td valign="center">
@@ -676,7 +629,7 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
         <tr>
             <td colspan="10">
                 <br>
-                → Proceed with Step 4 of Combo #1
+                → Proceed with Step 5 of Combo #1
                 <br>
             </td>
         </tr>
@@ -686,18 +639,8 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
 <br>
 
 <details>
-    <summary>Combo #3 - Eques Combo</summary>
+    <summary>Combo #3 - Eques + Abyss Combo</summary>
     <table>
-        <tr>
-            <td valign="center">
-                Requirements
-            </td>
-            <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000001.jpg" height=95px width=65px><br>
-                Banished
-            </td>
-            <td colspan="8">&nbsp;</td>
-        </tr>
         <tr>
             <td valign="center">
                 Opening hand
@@ -711,13 +654,7 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000006.jpg" height=95px width=65px>
             </td>
-            <td align="center">
-                +
-            </td>
-            <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000007.jpg" height=95px width=65px>
-            </td>
-            <td colspan="4">&nbsp;</td>
+            <td colspan="6">&nbsp;</td>
         </tr>
         <tr>
             <td>Ritual Summon</td>
@@ -764,7 +701,7 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
                 =>
             </td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000005.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000002.jpg" height=95px width=65px><br>
                 Search
             </td>
             <td align="center">&nbsp;</td>
@@ -792,12 +729,29 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
             </td>
             <td align="center">
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000001.jpg" height=95px width=65px><br>
-                Special
+                Banish
             </td>
-            <td align="center">&nbsp;</td>
+            <td colspan="6">&nbsp;</td>
+        </tr>
+        <tr>
+            <td>Now we need a contractor</td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000016.jpg" height=95px width=65px><br>
-                Activate
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000002.jpg" height=95px width=65px><br>
+                Summon
+            </td>
+            <td align="center">
+                =>
+            </td>
+            <td align="center">
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000007.jpg" height=95px width=65px><br>
+                Search
+            </td>
+            <td align="center">
+                =>
+            </td>
+            <td align="center">
+                Triggers<br>
+                effect
             </td>
             <td align="center">
                 =>
@@ -806,13 +760,7 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000016.jpg" height=95px width=65px><br>
                 To hand
             </td>
-            <td align="center">
-                =>
-            </td>
-            <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000016.jpg" height=95px width=65px><br>
-                Special
-            </td>
+            <td colspan="2">&nbsp;</td>
         </tr>
         <tr>
             <td>Now put all togeteher...</td>
@@ -827,17 +775,12 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
                 <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000018.jpg" height=95px width=65px><br>
                 Special
             </td>
-            <td align="center">=></td>
+            <td align="center">&nbsp;</td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000019.jpg" height=95px width=65px><br>
-                Banish
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000016.jpg" height=95px width=65px><br>
+                Special
             </td>
-            <td align="center">=></td>
-            <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/placeholder.jpg" height=95px width=65px><br>
-                Destroy
-            </td>
-            <td colspan="2">&nbsp;</td>
+            <td colspan="4">&nbsp;</td>
         </tr>
         <tr>
             <td>&nbsp;</td>
@@ -891,7 +834,7 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
             <td colspan="4">&nbsp;</td>
         </tr>
     </table>
-</details>-->
+</details>
 
 <br>
 
