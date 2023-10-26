@@ -7,8 +7,8 @@
 
 <br>
 
-## Description
-The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **Grimm Chain** monsters have a trigger effect when they are banished (some effects only trigger when banished from your deck). The **Grimm Chain** monsters are played along with the **Contractor** cards, which are the searchers for both archetype namespaces, the **Grimm Chain** and **Contractor** cards. In summary, the **Grimm Chain** archetype is a explosive OTK deck and/or control deck with a weakness in the defense.
+## Overview
+The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **Grimm Chain** monsters have a trigger effect when they are banished (some effects only trigger when banished from your deck). The **Grimm Chain** monsters are played along with the **Contractor** cards, which are the searchers for both archetype namespaces. There are strong Synchro, Xyz and Link Monsters. The **Grimm Chain** archetype has the potential to enable explosive OTKs, but the deck has to deal with a weakness in recovery and defence.
 
 <br>
 
