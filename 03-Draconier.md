@@ -1,5 +1,5 @@
 ## Table of Contents  
-1. [Description](#description)
+1. [Overview](#overview)
 2. [Personal Deck Rating](#personal-deck-rating)
 3. [Cards](#cards)
 4. [Combos](#combos)
@@ -7,7 +7,7 @@
 
 <br>
 
-## Description
+## Overview
 The **Draconier** archetype uses [Pendulum Summon](https://yugioh.fandom.com/wiki/Pendulum_Summon) to summon strong Xyz monsters. The deck consists of Level 4 Dragon-Type monsters with a Hand Trap effect and their evolution the Normal Level 6 Pendulum monsters. With the help of the **Draconier Summoner**, the Pendulum Summon monsters can be summoned by returning the pre-evolution to the hand. While the Pendulum monsters are used to summon strong Xyz monsters, the pre-evolutions are used to protect them.
 
 <br>
