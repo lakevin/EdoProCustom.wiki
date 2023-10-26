@@ -1,5 +1,5 @@
 ## Table of Contents  
-1. [Description](#description)
+1. [Overview](#overview)
 2. [Personal Deck Rating](#personal-deck-rating)
 3. [Cards](#cards)
 4. [Combos](#combos)
