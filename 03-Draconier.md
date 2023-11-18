@@ -470,4 +470,4 @@ Coming Soon
 <br>
 
 ## Example Decks
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/draconier-deck-example-1.png">
+<img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/draconier-deck-example-1.png">
