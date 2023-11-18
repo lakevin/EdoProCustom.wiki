@@ -840,4 +840,4 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
 <br>
 
 ## Example Decks
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/grimm-chain-deck-example-1.png">
+<img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/grimm-chain-deck-example-1.png">
