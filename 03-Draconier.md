@@ -13,7 +13,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 <br>
 
 ## Personal Deck Rating
-`Consistency: 🌕🌕🌕🌕🌑`<br>
+`Consistency: 🌕🌕🌕🌗🌑`<br>
 `Offensive:   🌕🌕🌕🌕🌗`<br>
 `Defensive:   🌕🌕🌕🌕🌑`<br>
 `Recovery:    🌕🌕🌕🌑🌑`<br>
