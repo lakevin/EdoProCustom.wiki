@@ -442,11 +442,68 @@ _No Trap Cards_
 ### **Extentions**
 <details>
 <summary>Show / Hide</summary>
-<table><tr><td>
 
-Coming Soon
-
-</td></tr></table>
+<table>
+<tr>
+    <td>
+        Image&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>Informations</td>
+    <td>Suggested Amount</td>
+</tr>
+<tr>
+    <td>
+        <img src="https://s3.duellinksmeta.com/cards/60c2b3aba0e24f2d54a52636_w360.webp" width=120px>
+    </td>
+    <td>
+        <b>Hieratic Seal of the Heavenly Spheres [24361622]</b><br><br>
+        2 Dragon monster<br>
+        ● <code>☠️ Monster Removal</code>+<code>🧩 Combo</code>: Returns a monster to the hand.
+        Can also be used to trigger your "Draconier" effects.<br>
+    </td>
+    <td>
+        0-1x (Optional)
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://s3.duellinksmeta.com/cards/60c2b3aba0e24f2d54a52626_w360.webp" width=120px>
+    </td>
+    <td>
+        <b>Hieratic Dragon King of Atum [27337596]</b><br><br>
+        2 Level 6 Dragon monsters<br>
+        ● <code>🔍 Searcher</code>+<code>🧩 Combo</code>: Can Special Summon combo pieces.<br>
+    </td>
+    <td>
+        0-1x (Optional)
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://s3.duellinksmeta.com/cards/640abe8cfb89dea8a1d9c37f_w360.webp" width=120px>
+    </td>
+    <td>
+        <b>Evolzar Lars [35103106]</b><br><br>
+        2 Level 6 monsters<br>
+        ● <code>🚫 Negate</code>: Omni negate (without destruction)<br>
+    </td>
+    <td>
+        0-1x (Optional)
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://s3.duellinksmeta.com/cards/60c2b3aca0e24f2d54a53044_w360.webp" width=120px>
+    </td>
+    <td>
+        <b>Pendulum Xyz [46005939]</b><br><br>
+        ● <code>🧩 Combo</code>: Can help you, when you starts with to many Level 6 Pendulum Monsters in your hand.<br>
+    </td>
+    <td>
+        0-3x (Optional)
+    </td>
+</tr>
+</table>
 </details>
 
 <br>
