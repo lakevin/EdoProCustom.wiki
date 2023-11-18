@@ -30,7 +30,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 <table>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000001.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000001.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Summoner, Sona [956000001]</b><br><br>
@@ -44,7 +44,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 </tr>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000002.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000002.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Summoner, Darga [956000002]</b><br><br>
@@ -56,7 +56,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 </tr>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000003.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000003.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Summoner, Madrago [956000003]</b><br><br>
@@ -69,7 +69,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 </tr>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000026.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000026.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Summoner, Lidra [956000026]</b><br><br>
@@ -82,7 +82,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 </tr>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000004.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000004.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Snakesnare [956000004]</b><br><br>
@@ -96,7 +96,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 </tr>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000005.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000005.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Nimbleclaw [956000005]</b><br><br>
@@ -110,7 +110,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 </tr>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000014.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000014.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Soulmaster [956000014]</b><br><br>
@@ -124,7 +124,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 </tr>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000016.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000016.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Goldfin [956000016]</b><br><br>
@@ -138,7 +138,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 </tr>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000025.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000025.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Nightshade [956000025]</b><br><br>
@@ -152,7 +152,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 </tr>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000006.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000006.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Goldnir [956000006]</b><br><br>
@@ -164,7 +164,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 </tr>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000012.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000012.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Skynir [956000012]</b><br><br>
@@ -176,7 +176,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 </tr>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000013.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000013.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Infernir [956000013]</b><br><br>
@@ -188,7 +188,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 </tr>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000017.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000017.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Jormungnir [956000017]</b><br><br>
@@ -200,7 +200,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 </tr>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000018.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000018.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Sparknir [956000018]</b><br><br>
@@ -220,7 +220,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 <table>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000011.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000011.jpg" width=120px>
     </td>
     <td>
         <b>Draconier's Lost World [956000011]</b><br><br>
@@ -234,7 +234,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 </tr>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000015.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000015.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Incantation Magic [956000015]</b><br><br>
@@ -247,7 +247,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 </tr>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000023.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000023.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Summoner's Rank-Up-Magic [956000023]</b><br><br>
@@ -259,7 +259,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 </tr>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000027.jpg" height=137px width=94px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000027.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Summoner's Exchange-Magic [956000027]</b><br><br>
@@ -286,8 +286,8 @@ _No Trap Cards_
 
 <table>
 <tr>
-    <td style="min-width:120px">
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000019.jpg" height=137px width=94px>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000019.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Sparkignite [956000019]</b><br><br>
@@ -300,8 +300,8 @@ _No Trap Cards_
     </td>
 </tr>
 <tr>
-    <td style="min-width:120px">
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000020.jpg" height=137px width=94px>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000020.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Sparkignite [956000020]</b><br><br>
@@ -314,8 +314,8 @@ _No Trap Cards_
     </td>
 </tr>
 <tr>
-    <td style="min-width:120px">
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000007.jpg" height=137px width=94px>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000007.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Brannir, the Heatwave [956000007]</b><br><br>
@@ -329,8 +329,8 @@ _No Trap Cards_
     </td>
 </tr>
 <tr>
-    <td style="min-width:120px">
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000009.jpg" height=137px width=94px>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000009.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Jadeitnir, the Earthquake [956000009]</b><br><br>
@@ -344,8 +344,8 @@ _No Trap Cards_
     </td>
 </tr>
 <tr>
-    <td style="min-width:120px">
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000021.jpg" height=137px width=94px>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000021.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Leviathnir, the Seadraken [956000021]</b><br><br>
@@ -359,8 +359,8 @@ _No Trap Cards_
     </td>
 </tr>
 <tr>
-    <td style="min-width:120px">
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000022.jpg" height=137px width=94px>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000022.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Tornanir, the Tempest [956000022]</b><br><br>
@@ -374,8 +374,8 @@ _No Trap Cards_
     </td>
 </tr>
 <tr>
-    <td style="min-width:120px">
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000008.jpg" height=137px width=94px>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000008.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Thuntnir, the Thunderbolt [956000008]</b><br><br>
@@ -389,8 +389,8 @@ _No Trap Cards_
     </td>
 </tr>
 <tr>
-    <td style="min-width:120px">
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000010.jpg" height=137px width=94px>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000010.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Fafnir, the Treasurer [956000010]</b><br><br>
@@ -404,8 +404,8 @@ _No Trap Cards_
     </td>
 </tr>
 <tr>
-    <td style="min-width:120px">
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000024.jpg" height=137px width=94px>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000024.jpg" width=120px>
     </td>
     <td>
         <b>Draconier Avatnir, the Elemental Dragon [956000024]</b><br><br>
