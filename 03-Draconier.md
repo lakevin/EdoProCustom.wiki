@@ -30,6 +30,14 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 <table>
 <tr>
     <td>
+        Image&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>Informations</td>
+    <td>Suggested Amount</td>
+</tr>
+<tr>
+    <td>
         <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000001.jpg" width=120px>
     </td>
     <td>
@@ -39,7 +47,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>🧩 Combo</code>: Exchange 1 monster you control ⇔ 1 monster from your hand<br>
     </td>
     <td>
-        Suggested Amount: 2-3x
+        2-3x
     </td>
 </tr>
 <tr>
@@ -51,7 +59,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>🧩 Combo</code>: Exchange 1 monster you control ⇔ 1 monster from your hand<br>
     </td>
     <td>
-        Suggested Amount: 1-2x
+        1-2x
     </td>
 </tr>
 <tr>
@@ -64,7 +72,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>🧩 Combo</code>: Exchange 1 monster you control ⇔ 1 monster from your deck<br>
     </td>
     <td>
-        Suggested Amount: 3x
+        3x
     </td>
 </tr>
 <tr>
@@ -77,7 +85,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>🧩 Combo</code>: Xyz monster can be used for Xyz Summon<br>
     </td>
     <td>
-        Suggested Amount: 2-3x
+        2-3x
     </td>
 </tr>
 <tr>
@@ -91,7 +99,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>🧩 Combo</code>: Special Summons 1 Level 4 "Draconier" monster from Deck
     </td>
     <td>
-        Suggested Amount: 2-3x
+        2-3x
     </td>
 </tr>
 <tr>
@@ -105,7 +113,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>🧩 Recycle</code>: Return monster from Pendulum zone to the Deck
     </td>
     <td>
-        Suggested Amount: 3x
+        3x
     </td>
 </tr>
 <tr>
@@ -119,7 +127,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>🧩 Recycle</code>: Return monster from GY to the hand
     </td>
     <td>
-        Suggested Amount: 1-2x
+        1-2x
     </td>
 </tr>
 <tr>
@@ -133,7 +141,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>🌪 Spell/Trap</code>: Destroy 1 Spell/Trap
     </td>
     <td>
-        Suggested Amount: 1-2x
+        1-2x
     </td>
 </tr>
 <tr>
@@ -147,7 +155,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>⚰️ Revival</code>: 1 "Draconier" Xyz monster
     </td>
     <td>
-        Suggested Amount: 3x
+        3x
     </td>
 </tr>
 <tr>
@@ -159,7 +167,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>🔰 Protection</code>: Destruction replacement
     </td>
     <td>
-        Suggested Amount: 1-2x
+        1-2x
     </td>
 </tr>
 <tr>
@@ -171,7 +179,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>➕ Extender</code>: Can Special Summon itself (from PZone)
     </td>
     <td>
-        Suggested Amount: 2-3x
+        2-3x
     </td>
 </tr>
 <tr>
@@ -183,7 +191,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>🔰 Protection</code>: Targeting effects
     </td>
     <td>
-        Suggested Amount: 2x
+        2x
     </td>
 </tr>
 <tr>
@@ -195,7 +203,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>🌪 Spell/Trap</code>: Removal for up to 2 Spell/Trap
     </td>
     <td>
-        Suggested Amount: 2x
+        2x
     </td>
 </tr>
 <tr>
@@ -207,7 +215,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>☠️ Destruction</code>: Removal for 1 monster
     </td>
     <td>
-        Suggested Amount: 2x
+        2x
     </td>
 </tr>
 </table>
@@ -220,6 +228,14 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 <table>
 <tr>
     <td>
+        Image&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>Informations</td>
+    <td>Suggested Amount</td>
+</tr>
+<tr>
+    <td>
         <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000011.jpg" width=120px>
     </td>
     <td>
@@ -229,7 +245,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>🧩 Combo</code>: Exchange 1 monster you control ⇔ 1 monster from your hand<br>
     </td>
     <td>
-        Suggested Amount: 3x
+        3x
     </td>
 </tr>
 <tr>
@@ -242,7 +258,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>🔍 Searcher</code>: Search for any "Draconier Summoner" Quick-Spell cards<br>
     </td>
     <td>
-        Suggested Amount: 2x
+        2x
     </td>
 </tr>
 <tr>
@@ -254,7 +270,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>🧩 Combo</code>+<code>⚡️ Quick Effect</code>: Xyz Summon with only 1 material<br>
     </td>
     <td>
-        Suggested Amount: 2x
+        2x
     </td>
 </tr>
 <tr>
@@ -267,7 +283,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
         ● <code>♻️ Recycle</code>: Return 1 "Draconier" Xyz monster from your GY to the Extra Deck
     </td>
     <td>
-        Suggested Amount: 1-2x
+        1-2x
     </td>
 </tr>
 </table>
@@ -277,14 +293,20 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 
 _No Trap Cards_
 
-</td></tr></table>
-</details>
 
 ### **Extra Deck**
 <details>
 <summary>Show / Hide</summary>
 
 <table>
+<tr>
+    <td>
+        Image&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>Informations</td>
+    <td>Suggested Amount</td>
+</tr>
 <tr>
     <td>
         <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/956000019.jpg" width=120px>
@@ -296,7 +318,7 @@ _No Trap Cards_
         ● <code>🧩 Combo</code>: Special Summons 1 Dragon-type "Draconier" Normal Monster from your hand<br>
     </td>
     <td>
-        Suggested Amount: 1-2x
+        1-2x
     </td>
 </tr>
 <tr>
@@ -310,7 +332,7 @@ _No Trap Cards_
         ● <code>ATK Boost</code>+<code>♻️ Recycle</code>: Return 1 "Draconier" monster to your hand, to boost the ATK of another "Draconier" monster.<br>
     </td>
     <td>
-        Suggested Amount: 1-2x
+        1-2x
     </td>
 </tr>
 <tr>
@@ -325,7 +347,7 @@ _No Trap Cards_
         ● <code>⚰️ Revival</code>: Special Summon 1 FIRE "Draconier" Pendulum Monster<br>
     </td>
     <td>
-        Suggested Amount: 1x
+        1x
     </td>
 </tr>
 <tr>
@@ -340,7 +362,7 @@ _No Trap Cards_
         ● <code>⚰️ Revival</code>: Special Summon 1 EARTH "Draconier" Pendulum Monster<br>
     </td>
     <td>
-        Suggested Amount: 1x
+        1x
     </td>
 </tr>
 <tr>
@@ -355,7 +377,7 @@ _No Trap Cards_
         ● <code>⚰️ Revival</code>: Special Summon 1 WATER "Draconier" Pendulum Monster<br>
     </td>
     <td>
-        Suggested Amount: 1x
+        1x
     </td>
 </tr>
 <tr>
@@ -370,7 +392,7 @@ _No Trap Cards_
         ● <code>⚰️ Revival</code>: Special Summon 1 WIND "Draconier" Pendulum Monster<br>
     </td>
     <td>
-        Suggested Amount: 1-2x
+        1-2x
     </td>
 </tr>
 <tr>
@@ -385,7 +407,7 @@ _No Trap Cards_
         ● <code>⚰️ Revival</code>: Special Summon 1 LIGHT "Draconier" Pendulum Monster<br>
     </td>
     <td>
-        Suggested Amount: 1-2x
+        1-2x
     </td>
 </tr>
 <tr>
@@ -400,7 +422,7 @@ _No Trap Cards_
         ● <code>🔰 Protection</code>: Destruction Replacement for itself<br>
     </td>
     <td>
-        Suggested Amount: 1x
+        1x
     </td>
 </tr>
 <tr>
@@ -414,7 +436,7 @@ _No Trap Cards_
         ● <code>☠️ Monster Removal</code>: Destroy many monsters of an Attribute<br>
     </td>
     <td>
-        Suggested Amount: 1x
+        1x
     </td>
 </tr>
 </table>
