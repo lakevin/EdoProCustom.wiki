@@ -1202,4 +1202,4 @@ You can only use effect ② and ③ of "Protectrix Greatsword" once per turn.</p
 <br>
 
 ## Example Decks
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/protectrix-deck-example-1.png">
+<img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/protectrix-deck-example-1.png">
