@@ -503,6 +503,18 @@ _No Trap Cards_
         0-3x (Optional)
     </td>
 </tr>
+<tr>
+    <td>
+        <img src="https://s3.duellinksmeta.com/cards/60c2b3aaa0e24f2d54a51e62_w360.webp" width=120px>
+    </td>
+    <td>
+        <b>Dragon Shrine [41620959]</b><br><br>
+        ● <code>🧩 Combo</code>: You can send "Draconier Nightshade" to the GY and use its effect to Special Summon itself.<br>
+    </td>
+    <td>
+        0-3x (Optional)
+    </td>
+</tr>
 </table>
 </details>
 
