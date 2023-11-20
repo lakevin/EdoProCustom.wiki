@@ -10,6 +10,14 @@
 ## Overview
 The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/wiki/Pendulum_Summon) to summon strong Xyz monsters. The deck consists of Level 4 Dragon-Type monsters with a Hand Trap effect and their evolution the Normal Level 6 Pendulum monsters. With the help of the **Draconier Summoner**, the Pendulum Summon monsters can be summoned by returning the pre-evolution to the hand. While the Pendulum monsters are used to summon strong Xyz monsters, the pre-evolutions are used to protect them.
 
+The strategy of the <b>Draconier</b> archetype is to Summon as many as possible Level 4 <b>Draconier</b> monsters to use their search effect to add enough Pendulum Monsters to your hand. Pendulum Monsters are really important setup the Pendulum Zones. I call this procedure "looping". All Level 4 <b>Draconier</b> monsters can start the "loop". <b>Draconier Summoner, Madrago</b> is the best starter of this deck. It can Special Summon 1 Level 4 "Draconier" monster for free. Especially <b>Draconier Snakesnare</b> or <b>Draconier Nimbleclaw</b> are good targets to Special Summon here. <b>Draconier's Lost World</b> can extend this combo easily.
+
+<b>Draconier Snakesnare</b> searches a copy of <b>Draconier Infernir</b>, that is good protection against targeting effects. When <b>Draconier Snakesnare</b> is returned to the hand, you can Special Summon <b>Draconier Nimbleclaw</b> or <b>Draconier Nightshade</b> to continue the combo.
+
+One of the most important monsters is <b>Draconier Nimbleclaw</b>. It searches <b>Draconier Skynir</b> (the only Dragon-Type monster of this archetype, that can return monsters you control to your hand), also it can Special Summon itself. Make sure you activate its 2nd effect that searches for any "Draconier" Spell Card.
+
+Another core monster card is <b>Draconier Nightshade</b>, which can help to setup the Pendulum Scales for Pendulum Summoning. Also you can Special Summon it for free, if you have 2 "Draconier" cards in your Pendulum Zones.
+
 <br>
 
 ## Personal Deck Rating
@@ -521,39 +529,32 @@ _No Trap Cards_
 <br>
 
 ## Combos
-<p>The strategy of the <b>Draconier</b> archetype is to Summon as many as possible Level 4 <b>Draconier</b> monsters to use their search effect to add enough Pendulum Monsters to your hand. Pendulum Monsters are really important setup the Pendulum Zones. I call this procedure "looping".</p>
 
-<p>All Level 4 <b>Draconier</b> monsters can start the "loop". <b>Draconier Summoner, Madrago</b> is the best starter of this deck. It can Special Summon 1 Level 4 "Draconier" monster for free. Especially <b>Draconier Snakesnare</b> or <b>Draconier Nimbleclaw</b> are good targets tp Special Summon. <b>Draconier's Lost World</b> can extend this combo easily.</p>
-
-<p><b>Draconier Snakesnare</b> searches a copy of <b>Draconier Infernir</b>, that is good protection against targeting effects. When <b>Draconier Snakesnare</b> is returned to the hand, you can Special Summon <b>Draconier Nimbleclaw</b> or <b>Draconier Nightshade</b> to continue the combo.</p>
-
-<p>One of the most important monsters is <b>Draconier Nimbleclaw</b>. It searches <b>Draconier Skynir</b> (the only Dragon-Type monster of this archetype, that can return monsters you control to your hand), also it can Special Summon itself. Make sure you activate its 2nd effect that searches for any "Draconier" Spell Card.</p>
-
-<p>Another core monster card is <b>Draconier Nightshade</b>, which can help to setup the Pendulum Scales for Pendulum Summoning. Also you can Special Summon it for free, if you have 2 "Draconier" cards in your Pendulum Zones.</p>
-
-<br>
-
-<p><b>Start Hand:</b> "Draconier Summoner, Madrago" + 1 other hand card</p>
-<ol>
-    <li>Special Summon "Draconier Summoner, Madrago" and activate its effect to Special Summon "Draconier Nimbleclaw".</li>
-    <li>Use the effect of "Draconier Nimbleclaw" to add a copy of "Draconier Skynir" to your hand and place "Draconier Skynir" into a Pendulum Zone.</li>
-    <li>Now the 2nd effect "Draconier Nimbleclaw" can be activated, to add "Draconier's Lost World" to your hand (if possible discard a Level 6 Pendulum Monster). If you have already a "Draconier's Lost World" in your hand, you can add a copy of "Draconier Incantation Magic" to your hand.</li>
-    <li>Activate "Draconier's Lost World" and use its 2nd effect to Special Summon "Draconier Snakesnare", then shuffle "Draconier Nimbleclaw" back to your Deck. Grab a copy of "Draconier Infernir" by using the effect of "Draconier Snakesnare". Place "Draconier Infernir" into your other Pendulum Zone.</li>
-    <li>After that you can activate the Pendulum Effect of "Draconier Skynir" to return "Draconier Snakesnare" to your hand, and if you do, Special Summon "Draconier Skynir". Activate the 3rd effect of "Draconier Snakesnare" to Special Summon "Draconier Nightshade" to your field. (Don't use its effect yet.)</li>
-    <li>Link Summon into "Draconier Sparkignite" by using "Draconier Nightshade" as material, then add "Draconier Sparknir" to your hand. If you don't have a Level 6 Pendulum Monster in your GY, you should use "Draconier Skynier" as Link material.</li>
-    <li>Place "Draconier Sparknir" into the free Pendulum Zone that the 1st effect of "Draconier Nightshade" can be activated.</li>
-    <li>Special Summon "Draconier Nightshade" with its own effect and destroy "Draconier Sparknir" in your Pendulum Zone to place a Pendulum Monster with a Pendulum Scale of 7 into the zone.</li>
-    <li>In this step its time for the Link Summoning of "Draconier Grand Summoner, Rise". You have to use "Draconier Sparkignite" and "Draconier Summoner, Madrago" as material, because a empty Extra Monster Zone is needed.<br>
-    <i>(<b><u>Attention!</u></b> Make sure you have 1 Level 6 "Draconier" Pendulum Monster in your GY and 1 Level 6 "Draconier" in your face-up Extra Deck. If not the effect of "Draconier Grand Summoner, Rise" will not trigger.)</i>
-    </li>
-    <li>You can use both monsters Summoned by this effect to perform an Xyz Summon.
-        <ul>
-            <li>If you are going first then "Draconier Tornanir, the Tempest" would be a good choice. It can search for a copy of "Draconier Goldfin", to protect a "Draconier" card from being destroyed.</li>
-            <li>Otherwise you can Xyz Summons "Draconier Brannir, the Heatwave" to push leathal.</li>
-            <li>If you have a copy of "Draconier Summoner's Rank-Up-Magic" in your hand, you can use it to Summon "Draconier Thuntnir, the Thunderbolt", which is an Omni negate in your opponent's turn.</li>
-        </ul>
-    </li>
-</ol>
+<details>
+    <summary><b>Start Hand:</b> "Draconier Summoner, Madrago" + 1 other hand card</summary>
+    <table><tr><td>
+        <ol>
+            <li>Special Summon "Draconier Summoner, Madrago" and activate its effect to Special Summon "Draconier Nimbleclaw".</li>
+            <li>Use the effect of "Draconier Nimbleclaw" to add a copy of "Draconier Skynir" to your hand and place "Draconier Skynir" into a Pendulum Zone.</li>
+            <li>Now the 2nd effect "Draconier Nimbleclaw" can be activated, to add "Draconier's Lost World" to your hand (if possible discard a Level 6 Pendulum Monster). If you have already a "Draconier's Lost World" in your hand, you can add a copy of "Draconier Incantation Magic" to your hand.</li>
+            <li>Activate "Draconier's Lost World" and use its 2nd effect to Special Summon "Draconier Snakesnare", then shuffle "Draconier Nimbleclaw" back to your Deck. Grab a copy of "Draconier Infernir" by using the effect of "Draconier Snakesnare". Place "Draconier Infernir" into your other Pendulum Zone.</li>
+            <li>After that you can activate the Pendulum Effect of "Draconier Skynir" to return "Draconier Snakesnare" to your hand, and if you do, Special Summon "Draconier Skynir". Activate the 3rd effect of "Draconier Snakesnare" to Special Summon "Draconier Nightshade" to your field. (Don't use its effect yet.)</li>
+            <li>Link Summon into "Draconier Sparkignite" by using "Draconier Nightshade" as material, then add "Draconier Sparknir" to your hand. If you don't have a Level 6 Pendulum Monster in your GY, you should use "Draconier Skynier" as Link material.</li>
+            <li>Place "Draconier Sparknir" into the free Pendulum Zone that the 1st effect of "Draconier Nightshade" can be activated.</li>
+            <li>Special Summon "Draconier Nightshade" with its own effect and destroy "Draconier Sparknir" in your Pendulum Zone to place a Pendulum Monster with a Pendulum Scale of 7 into the zone.</li>
+            <li>In this step its time for the Link Summoning of "Draconier Grand Summoner, Rise". You have to use "Draconier Sparkignite" and "Draconier Summoner, Madrago" as material, because a empty Extra Monster Zone is needed.<br>
+            <i>(<b><u>Attention!</u></b> Make sure you have 1 Level 6 "Draconier" Pendulum Monster in your GY and 1 Level 6 "Draconier" in your face-up Extra Deck. If not the effect of "Draconier Grand Summoner, Rise" will not trigger.)</i>
+            </li>
+            <li>You can use both monsters Summoned by this effect to perform an Xyz Summon.
+                <ul>
+                    <li>If you are going first then "Draconier Tornanir, the Tempest" would be a good choice. It can search for a copy of "Draconier Goldfin", to protect a "Draconier" card from being destroyed.</li>
+                    <li>Otherwise you can Xyz Summons "Draconier Brannir, the Heatwave" to push leathal.</li>
+                    <li>If you have a copy of "Draconier Summoner's Rank-Up-Magic" in your hand, you can use it to Summon "Draconier Thuntnir, the Thunderbolt", which is an Omni negate in your opponent's turn.</li>
+                </ul>
+            </li>
+        </ol>
+    </td></tr></table>
+</details>
 
 <br>
 
