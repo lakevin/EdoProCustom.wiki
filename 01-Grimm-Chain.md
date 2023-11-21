@@ -956,7 +956,7 @@ The Xyz monsters of this archetype can extend the with Monster Removal and Effec
                 =>
             </td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000001.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000004.jpg" height=95px width=65px><br>
                 Banish
             </td>
             <td colspan="6">&nbsp;</td>
