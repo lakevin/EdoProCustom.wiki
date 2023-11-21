@@ -766,6 +766,7 @@ The Xyz monsters of this archetype can extend the with Monster Removal and Effec
 
 <details>
     <summary><b>#2 Start Hand:</b> "Oz Vessalius" + 1 Ritual Spell OR "Gilbert Nightray" + 1 Ritual monster</summary>
+    <br>
     <table>
         <tr>
             <td valign="center">
@@ -866,6 +867,7 @@ The Xyz monsters of this archetype can extend the with Monster Removal and Effec
 
 <details>
     <summary><b>#3 Combo:</b> "Eques" + "Abyss of the Grimm Chain"</summary>
+    <br>
     <table>
         <tr>
             <td valign="center">
