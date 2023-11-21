@@ -8,7 +8,14 @@
 <br>
 
 ## Overview
-The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **Grimm Chain** monsters have a trigger effect when they are banished (some effects only trigger when banished from your deck). The **Grimm Chain** monsters are played along with the **Contractor** cards, which are the searchers for both archetype namespaces. There are strong Synchro, Xyz and Link Monsters. The **Grimm Chain** archetype has the potential to enable explosive OTKs, but the deck has to deal with a weakness in recovery and defence.
+The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **Grimm Chain** monsters have a trigger effect when they are banished (some effects only trigger when banished from your deck). The **Grimm Chain** monsters are played along with the **Contractor** cards, which are the searchers for both archetype namespaces. There are a Synchro Monster, a Link Monster and some Xyz Monsters. The **Grimm Chain** archetype has the potential to build up a board with many negations, which should restrict your opponent, so that you can finally push for an OTK. But this deck has to deal with weaknesses in consistency and recovery.
+
+### Strategy
+The main focus of the deck is to Ritual Summon "Owl, the Black Winged Chain" as soon as possible to start your combo. It can be searched by "Oz Vessalius, the Contractor". Also a Ritual Spell is needed to perform its Ritaul Summon. In your first turn the best target is "Alliance with the Black Winged Chain", that can be searched with "Gilbert Nightray, the Contractor" or "Oz the B-Rabbit, Grimm Chain of the Abyss".
+
+With the effect of "Alliance with the Black Winged Chain" you can easily banish "Grimm Chain" monsters from your field, hand or Deck to trigger ther effects and continue the combo.
+
+The Xyz monsters of this archetype can extend the with Monster Removal and Effect Negation. If possible you want to Summon "Mad Hatter, Grimm Chain of the Abyss" to have an extra negation on the field.
 
 <br>
 
@@ -26,278 +33,498 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
 ### **Core Monsters**
 <details>
 <summary>Show / Hide</summary>
-<table><tr><td>
 
-<p><b>Oz Vessalius, the Contractor</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000001.jpg" height=137px width=94px>
-<p>[Searcher] <b>Grimm Chain</b> monsters (also the Ritual monsters)</p>
-<p><b>Suggested Amount: 2-3x</b></p>
-
-<br>
-
-<p><b>Gilbert Nightray, the Contractor</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000002.jpg" height=137px width=94px>
-<p>[Searcher] <b>Grimm Chain</b> or <b>Contractor</b> Spell Cards.</p>
-<p><b>Suggested Amount: 2-3x</b></p>
-
-<br>
-
-<p><b>Rufus Barma, the Contractor</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000003.jpg" height=137px width=94px>
-<p>[Searcher] <b>Grimm Chain</b> or <b>Contractor</b> Trap Cards. </p>
-<p><b>Suggested Amount: 0-1x</b></p>
-
-<br>
-
-<p><b>Xerxes Break, the Contractor</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000004.jpg" height=137px width=94px>
-<p>[Extender] Special Summons 1 <b>Contractor</b> monster from your deck.</p>
-<p><b>Suggested Amount: 3x</b></p>
-
-<br>
-
-<p><b>Glen Baskerville, the Contractor</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000005.jpg" height=137px width=94px>
-<p>This card is primarly used as whole material for Ritual Summons. And if it is used you can banish 1 <b>Contractor</b> monster from your deck. The banished card is a traget for "Eques, Grimm Chain of the Abyss".</p>
-<p><b>Suggested Amount: 2-3x</b></p>
-
-<br>
-
-<p><b>Gryphon, the Black Winged Chain</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000011.jpg" height=137px width=94px>
-<p>This card is a resource remover. It can [Banish] 1 monster in any Graveyards.</p>
-<p><b>Suggested Amount: 1x</b></p>
-
-<br>
-
-<p><b>Raven, the Black Winged Chain</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000012.jpg" height=137px width=94px>
-<p>This card is a once per turn [Monster Negate] which also increase its ATK with this effect.</p>
-<p><b>Suggested Amount: 1x</b></p>
-
-<br>
-
-<p><b>Dodo, the Black Winged Chain</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000013.jpg" height=137px width=94px>
-<p>This card generates [Tokens] which can be used for link summons. Moreover it can [Stall] your opponent with its protection effect, while you control a Token.</p>
-<p><b>Suggested Amount: 1x</b></p>
-
-<br>
-
-<p><b>Jabberwock, the Black Winged Chain</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000015.jpg" height=137px width=94px>
-<p>Multi [Destroyer] for all cards in this card's column that your opponent controls.</p>
-<p><b>Suggested Amount: 1x</b></p>
-
-<br>
-
-<p><b>Owl, the Black Winged Chain</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000024.jpg" height=137px width=94px>
-<p>This card functions as an additional Ritual Spell card.</p>
-<p><b>Suggested Amount: 1x</b></p>
-
-<br>
-
-<p><b>Alice, Grimm Chain of the Abyss</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000016.jpg" height=137px width=94px>
-<p>[Extender] Can Special Summon itself, if you control a <b>Contractor</b> monster.</p>
-<p><b>Suggested Amount: 2-3x</b></p>
-
-<br>
-
-<p><b>Cheshire, Grimm Chain of the Abyss</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000017.jpg" height=137px width=94px>
-<p>[Extender] Can Special Summon itself, if it is banished from your deck. Can be achieved by Ritual Spell cards.</p>
-<p><b>Suggested Amount: 2x</b></p>
-
-<br>
-
-<p><b>Eques, Grimm Chain of the Abyss</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000018.jpg" height=137px width=94px>
-<p>[Milling] When summoned, you can banish <b>Grimm Chain</b> monsters from your deck. [Special Summon] When banished it can Special Summon <b>Contractor</b> monster.</p>
-<p><b>Suggested Amount: 2-3x</b></p>
-
-<br>
-
-<p><b>Leon, Grimm Chain of the Abyss</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000019.jpg" height=137px width=94px>
-<p>[Destroy] When banished non-target destruction.</p>
-<p><b>Suggested Amount: 1x</b></p>
-
-<br>
-
-<p><b>March Hare, Grimm Chain of the Abyss</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000027.jpg" height=137px width=94px>
-<p>[Banish] own "Contractor" monsters temporary to protect them. Can Special Summon itself when a monster you control is destroyed.</p>
-<p><b>Suggested Amount: 0-1x</b></p>
-
-<br>
-
-<p><b>Dormouse, Grimm Chain of the Abyss</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000028.jpg" height=137px width=94px>
-<p>[Stall] Can save you from lethal damage and help to recover when lossing the board.</p>
-<p><b>Suggested Amount: 1-2x</b></p>
-
-</td></tr></table>
+<table>
+<tr>
+    <td>
+        Image&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>
+        Informations&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>Suggested Amount</td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000001.jpg" width=120px>
+    </td>
+    <td>
+        <b>Oz Vessalius, the Contractor [960000001]</b><br><br>
+        ● <code>🔰 Protection</code>: Cannot be targeted or destroyed.<br>
+        ● <code>🔍 Searcher</code>: 1 "Grimm Chain" monster from your Deck.<br>
+    </td>
+    <td>
+        2-3x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000002.jpg" width=120px>
+    </td>
+    <td>
+        <b>Gilbert Nightray, the Contractor [960000002]</b><br><br>
+        ● <code>🔰 Protection</code>: Cannot be targeted or destroyed.<br>
+        ● <code>🔍 Searcher</code>: 1 "Grimm Chain" or "Contractor" Spell from Deck.<br>
+    </td>
+    <td>
+        2-3x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000003.jpg" width=120px>
+    </td>
+    <td>
+        <b>Rufus Barma, the Contractor [960000003]</b><br><br>
+        ● <code>🔰 Protection</code>: Cannot be targeted or destroyed.<br>
+        ● <code>🔍 Searcher</code>: 1 "Grimm Chain" or "Contractor" Trap from your Deck.<br>
+    </td>
+    <td>
+        1x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000004.jpg" width=120px>
+    </td>
+    <td>
+        <b>Xerxes Break, the Contractor [960000004]</b><br><br>
+        ● <code>🔰 Protection</code>: Cannot be targeted or destroyed.<br>
+        ● <code>🚀 Starter</code>+<code>🧩 Combo</code>: Special Summon 1 "Contractor" monster from your hand or Deck.<br>
+    </td>
+    <td>
+        3x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000005.jpg" width=120px>
+    </td>
+    <td>
+        <b>Glen Baskerville, the Contractor [960000005]</b><br><br>
+        ● <code>🔰 Protection</code>: Cannot be targeted or destroyed.<br>
+        ● <code>🧩 Combo</code>: Can be used as entire Ritual material.<br>
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000011.jpg" width=120px>
+    </td>
+    <td>
+        <b>Gryphon, the Black Winged Chain [960000011]</b><br><br>
+        ● <code>⚰️ Monster Removal</code>: Banish 1 monster from any Graveyard(s).<br>
+        ● <code>⚔️ ATK Boost</code>: Increase ATK for each banished monster.<br>
+    </td>
+    <td>
+        1x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000012.jpg" width=120px>
+    </td>
+    <td>
+        <b>Raven, the Black Winged Chain [960000012]</b><br><br>
+        ● <code>🚫 Negate</code>: Negates a monster effect (without destruction).<br>
+        ● <code>⚔️ ATK Boost</code>: Increase ATK equal the ATK of negated monster.<br>
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000013.jpg" width=120px>
+    </td>
+    <td>
+        <b>Dodo, the Black Winged Chain [960000013]</b><br><br>
+        ● <code>➕ Token Summon</code>: Special Summons a Token with good stats.<br>
+        ● <code>☠️ Destruction</code>: Can target and destroy 1 card on the field.<br>
+        ● <code>🔰 Protection</code>: Cannot be targeted or destroyed while a Token(s) is on the field.<br>
+    </td>
+    <td>
+        0-1x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000024.jpg" width=120px>
+    </td>
+    <td>
+        <b>Owl, the Black Winged Chain [960000024]</b><br><br>
+        ● <code>🧩 Combo</code>: Banishes 1 "Grimm Chain" Ritual Monster.<br>
+        ● <code>➕ Extender</code>: Can Ritual Summon 1 of your banished "Grimm Chain" monsters.<br>
+    </td>
+    <td>
+        2-3x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000016.jpg" width=120px>
+    </td>
+    <td>
+        <b>Alice, Grimm Chain of the Abyss [960000016]</b><br><br>
+        ● <code>➕ Extender</code>: Can Special Summon itself, if you control a "Contractor" monster.<br>
+        ● <code>♻️ Recycle</code>: Can recycle itself, if a "Contractor" monster is summoned.<br>
+        ● <code>🧩 Searcher</code>: Add 1 "Contractor" to your hand.<br>
+    </td>
+    <td>
+        3x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000017.jpg" width=120px>
+    </td>
+    <td>
+        <b>Cheshire, Grimm Chain of the Abyss [960000017]</b><br><br>
+        ● <code>➕ Extender</code>: Can Special Summon itself when it is banished from your Deck.<br>
+        ● <code>☠️ Monster Removal</code>: Can banish a monster temporary .<br>
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000018.jpg" width=120px>
+    </td>
+    <td>
+        <b>Eques, Grimm Chain of the Abyss [960000018]</b><br><br>
+        ● <code>🧩 Combo</code>: Banishes 1 "Contractor" monster from your deck, when it is banished.<br>
+        ● <code>⚰️ Revival</code>: Special Summons 1 of your banished "Contractor" monsters.<br>
+    </td>
+    <td>
+        2-3x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000019.jpg" width=120px>
+    </td>
+    <td>
+        <b>Leon, Grimm Chain of the Abyss [960000019]</b><br><br>
+        ● <code>⚔️ ATK Boost</code>: Increase the ATK of all "Grimm Chain" monsters by 500.<br>
+        ● <code>☠️ Destruction</code>: Non-targeting destruction, when it is banished.<br>
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000027.jpg" width=120px>
+    </td>
+    <td>
+        <b>March Hare, Grimm Chain of the Abyss [960000027]</b><br><br>
+        ● <code>➕ Extender</code>: Can Special Summon itself when a chain of 3 or higher Links exists.<br>
+        ● <code>🔰 Bounce</code>+<code>⚡️ Quick Effect</code>: Can protect "Contractor" monsters by banish them temporary.<br>
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000028.jpg" width=120px>
+    </td>
+    <td>
+        <b>Dormouse, Grimm Chain of the Abyss [960000028]</b><br><br>
+        ● <code>🚫 Negate</code>+<code>🔰 Stall</code>: Can negate an attack, and if this card is Speical summoned, it can nagate a further monster effect.<br>
+        ● <code>☠️ Face-Down Flip</code>: Can flip a monster face-down, when it is banished.<br>
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+</table>
 </details>
 
 ### **Core Spells**
 <details>
 <summary>Show / Hide</summary>
-<table><tr><td>
 
-<p><b>Alliance with the Black Winged Chain</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000006.jpg" height=137px width=94px>
-<p>Ritual Spell card for <b>Grimm Chain</b> Ritual monsters. [Special Summons] banished monsters or from your hand. [Materials] can be used from your field, hand or banished from your deck.</p>
-<p><b>Suggested Amount: 3x</b></p>
-
-<br>
-
-<p><b>Pact with the Black Winged Chain</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000009.jpg" height=137px width=94px>
-<p>Ritual Spell card for <b>Grimm Chain</b> Ritual monsters. [Special Summons] from your hand or deck (but only temporary). [Materials] can be used from your field or banished cards by shuffeling back into deck.</p>
-<p><b>Suggested Amount: 1-2x</b></p>
-
-<br>
-
-<p><b>Abyss of Grimm Chains</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000007.jpg" height=137px width=94px>
-<p>Field Spell that [Banish] all monsters instead of sending them to the GY. It helps to trigger the effects of your monsters when banished and is also a Floodgate.</p>
-<p><b>Suggested Amount: 3x</b></p>
-
-<br>
-
-<p><b>Contractor's Pandora</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000025.jpg" height=137px width=94px>
-<p>This card is increase the consistency of Summoning Ritual Monsters. This allows an one card combo which ends with "The Intention of the Abyss" on the board. Best targets are "Oz Vessalius, the Contractor" and "Gilbert Nightray, the Contractor" to be Special Summones by this card.</p>
-<p><b>Suggested Amount: 3x</b></p>
-
-</td></tr></table>
+<table>
+<tr>
+    <td>
+        Image&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>
+        Informations&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>Suggested Amount</td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000006.jpg" width=120px>
+    </td>
+    <td>
+        <b>Alliance with the Black Winged Chain [960000006]</b><br><br>
+        ● <code>🌀 Ritual Spell</code>: Ritual Summons any "Grimm Chain" Ritual Monster by banishing the materials from your field, hand or Deck. The Ritual Monster can be Summoned while it is banished or in your hand.<br>
+        ● <code>🧩 Combo</code>: Usefull to trigger the effects of the banished "Grimm Chain" monsters.<br>
+    </td>
+    <td>
+        2-3x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000009.jpg" width=120px>
+    </td>
+    <td>
+        <b>Pact with the Black Winged Chain [960000009]</b><br><br>
+        ● <code>🌀 Ritual Spell</code>: Ritual Summons any "Grimm Chain" Ritual Monster by returning the materials that are banished or in your GY to your deck. The Ritual Monster can be Summoned while it is banished or in your Deck.<br>
+        ● <code>🧩 Recycle</code>: Usefull to recycle banished "Grimm Chain" monsters.<br>
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000007.jpg" width=120px>
+    </td>
+    <td>
+        <b>Abyss of Grimm Chains [960000007]</b><br><br>
+        ● <code>💣 Floodgate</code>: Banishes any monster that it is sent to the GY is banished instead.<br>
+        ● <code>🧩 Combo</code>: Once per turn: Banish 1 "Grimm Chain" monster from your Deck or Special Summon 1 of your banished "Grimm Chain monsters.<br>
+    </td>
+    <td>
+        3x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000025.jpg" width=120px>
+    </td>
+    <td>
+        <b>Contractor's Pandora [960000025]</b><br><br>
+        ● <code>🚀 Starter</code>: Special Summon 1 "Contractor" and 1 "Grimm Chain" monster from your Deck or that are banished.<br>
+        (It restricts you so that you can Special Summon only "Grimm Chain" monsters for the rest of this turn.)<br>
+    </td>
+    <td>
+        3x
+    </td>
+</tr>
+</table>
 </details>
 
 ### **Core Traps**
 <details>
 <summary>Show / Hide</summary>
-<table><tr><td>
 
-<p><b>Contractor Counter</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000008.jpg" height=137px width=94px>
-<p>This Trap card can banish any opponent card, but you have to tribute a <b>Grimm Chain</b> monster you control.</p>
-<p><b>Suggested Amount: 1-3x</b></p>
-
-<br>
-
-<p><b>Contractor Protection</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000010.jpg" height=137px width=94px>
-<p>All <b>Contractor</b> monster have its own protection do effect. To also protect your <b>Grimm Chain</b> monsters from targeting or destruction this card can be useful.</p>
-<p><b>Suggested Amount: 0-1x</b></p>
-
-</td></tr></table>
+<table>
+<tr>
+    <td>
+        Image&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>
+        Informations&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>Suggested Amount</td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000008.jpg" width=120px>
+    </td>
+    <td>
+        <b>Contractor Counterattack [960000008]</b><br><br>
+        ● <code>☠️ Monster Removal</code>+<code>🌪 Spell/Trap Removal</code>: When you banish a "Grimm Chain" monster you control, you can banish 1 card your oppoenent controls.<br>
+    </td>
+    <td>
+        1-3x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000008.jpg" width=120px>
+    </td>
+    <td>
+        <b>Contractor Protection [960000008]</b><br><br>
+        ● <code>🔰 Protection</code>: If youe control a face-up "Contractor" monster your ooponent cannot target or destroy "Grimm Chain" monsters.<br>
+    </td>
+    <td>
+        0-1x
+    </td>
+</tr>
+</table>
 </details>
 
 ### **Extra Deck**
 <details>
 <summary>Show / Hide</summary>
-<table><tr><td>
 
-<p><b>Doldum, Grimm Chain of the Abyss</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000020.jpg" height=137px width=94px>
-<p>
-    2 "Grimm Chain" monsters<br>
-    This card can equip at maximum 1 monster card your opponent controls to itself. An option to get rid of annoying monsters.
-</p>
-<p><b>Suggested Amount: 1-3x</b></p>
-
-<br>
-
-<p><b>B-Rabbit, Grimm Chain of the Abyss</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000021.jpg" height=137px width=94px>
-<p>
-    2 Level 3 Spellcaster-type monsters<br>
-    [Banishes] 1 monster card your opponent controls. Helps against destruction protection effects.
-</p>
-<p><b>Suggested Amount: 0-1x</b></p>
-
-<br>
-
-<p><b>Mad Hatter, Grimm Chain of the Abyss</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000022.jpg" height=137px width=94px>
-<p>
-    3 Level 3 "Grimm Chain" monsters<br>
-    Powerful [Omni Negate] card. Can be summoned by the "Eques, Grimm Chain of the Abyss" combo.
-</p>
-<p><b>Suggested Amount: 0-1x</b></p>
-
-<br>
-
-<p><b>The Intention of the Abyss</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000023.jpg" height=137px width=94px>
-<p>
-    2 or more Level 9 "Grimm Chain" monsters<br>
-    An ultimative boss monster, which can banish monster from your opponents Extra Deck to take away the opponent's options. Each time a card is banished the power of this card can be increased. But if this card hast do many materials it wipes the board.
-</p>
-<p><b>Suggested Amount: 0-1x</b></p>
-
-<br>
-
-<p><b>Headhunter, Grimm Chain of the Abyss</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000026.jpg" height=137px width=94px>
-<p>
-    1 "Contractor" Tuner + 2 DARK monsters<br>
-    This card can [Destroy] monsters during Damage Step and [Special Summons] monsters banished monsters and change its Level to 9. Which helps to Summon "The Intention of the Abyss". A Xyz monster which uses this card as material obtain the effect to negates all effects of Special Summoned monsters, except they were banished before.
-</p>
-<p><b>Suggested Amount: 0-1x</b></p>
-
-<br>
-
-<p><b>Oz the B-Rabbit, Grimm Chain of the Abyss</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000029.jpg" height=137px width=94px>
-<p> [Searcher] for "Grimm Chain" Ritual Spell cards. Also this card helps to banish cards from your Deck or GY.</p>
-<p><b>Suggested Amount: 2x</b></p>
-
-</td></tr></table>
+<table>
+<tr>
+    <td>
+        Image&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>
+        Informations&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>Suggested Amount</td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000020.jpg" width=120px>
+    </td>
+    <td>
+        <b>Doldum, Grimm Chain of the Abyss [960000020]</b><br><br>
+        2 Level 3 "Grimm Chain" monsters<br>
+        ● <code>☠️ Monster Removal</code>: Equip 1 monster your opponent controls to this card.<br>
+    </td>
+    <td>
+        1x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000021.jpg" width=120px>
+    </td>
+    <td>
+        <b>B-Rabbit, Grimm Chain of the Abyss [960000021]</b><br><br>
+        2 Level 3 Spellcaster monsters<br>
+        ● <code>➕ Extender</code>: Can be Special Summon by using the Link Monster "Oz the B-Rabbit, Grimm Chain of the Abyss".<br>
+        ● <code>☠️ Monster Removal</code>: Banish 1 monster your opponent controls.<br>
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000022.jpg" width=120px>
+    </td>
+    <td>
+        <b>Mad Hatter, Grimm Chain of the Abyss [960000022]</b><br><br>
+        3 Level 3 "Grimm Chain" monsters<br>
+        ● <code>🚫 Negate</code>: Omni negate with destruction effect.<br>
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000023.jpg" width=120px>
+    </td>
+    <td>
+        <b>The Intention of the Abyss [960000023]</b><br><br>
+        3 Level 9 "Grimm Chain" monsters<br>
+        ● <code>🚫 Negate</code>: Can negate an effect that targets a "Grimm Chain" card.<br>
+        ● <code>🧩 Combo</code>: Can Special Summon an attached monster or attach a monster you control to it.
+    </td>
+    <td>
+        1x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000026.jpg" width=120px>
+    </td>
+    <td>
+        <b>Headhunter, Grimm Chain of the Abyss [960000026]</b><br><br>
+        1 "Contractor" Tuner + 2 DARK monsters<br>
+        ● <code>🌀 Tuner</code>: For its Synchro Summon it can treat a "Contractor" monster as Tuner.<br>
+        ● <code>☠️ Destruction</code>+<code>🧩 Combo</code>: When this card battles it can destroy 1 of your opponent's monster,<br>
+         and if it does, it can Special Summon 1 of your banished "Grimm Chain" and change its Level to 9.
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000029.jpg" width=120px>
+    </td>
+    <td>
+        <b>Oz the B-Rabbit, Grimm Chain of the Abyss [960000029]</b><br><br>
+        2 Spellcaster monster, including a "Grimm Chain" monster<br>
+        ● <code>🔍 Searcher</code>: Searches for a "Grimm Chain" Ritual Spell.<br>
+        ● <code>🧩 Combo</code>: Banishes a "Grimm Chain" monster from your Deck or GY.
+    </td>
+    <td>
+        2x
+    </td>
+</tr>
+</table>
 </details>
 
 ### **Extentions**
 <details>
 <summary>Show / Hide</summary>
 
-<table><tr><td>
-
-<p><b>Gold Sarcophagus</b></p>
-<img src="https://s3.duellinksmeta.com/cards/60c2b3aba0e24f2d54a52465_w360.webp" height=137px width=94px>
-<p>Helps to trigger the effects of "Grimm Chain" monsters when they get banished.</p>
-<p><b>Suggested Amount: 1x (limted)</b></p>
-
-<br>
-
-<p><b>Manju of the Ten Thousand Hands</b></p>
-<img src="https://s3.duellinksmeta.com/cards/60c2b3aba0e24f2d54a52b32_w360.webp" height=137px width=94px>
-<p>Can increase the consistency of searching Ritual Spells or Monsters, but cannot be used to Special Summon "Grimm Chain" Extra Deck monsters.</p>
-<p><b>Suggested Amount: 0-3x</b> (Optional)</p>
-
-<br>
-
-<p><b>Dimensional Fissure</b></p>
-<img src="https://s3.duellinksmeta.com/cards/60c2b3aaa0e24f2d54a51d8d_w360.webp" height=137px width=94px>
-<p>Helps along the "Grimm Chain" Field Spell to banish many cards. Floodgate for deck's which banishing weakness.</p>
-<p><b>Suggested Amount: 0-3x</b> (Optional)</p>
-
-<br>
-
-<p><b>Leviair the Sea Dragon</b></p>
-<img src="https://s3.duellinksmeta.com/cards/60c2b3aba0e24f2d54a5296f_w360.webp" height=137px width=94px>
-<p>Special Summons banished monsters.</p>
-<p><b>Suggested Amount: 0-1x</b></p>
-
-</td></tr></table>
+<table>
+<tr>
+    <td>
+        Image&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>
+        Informations&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>Suggested Amount</td>
+</tr>
+<tr>
+    <td>
+        <img src="https://s3.duellinksmeta.com/cards/60c2b3aba0e24f2d54a52465_w360.webp" width=120px>
+    </td>
+    <td>
+        <b>Gold Sarcophagus [75500286]</b><br><br>
+        ● <code>🧩 Combo</code>: Helps to trigger the effects of "Grimm Chain" monsters when they are banished.<br>
+    </td>
+    <td>
+        0-1x (Limited)
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://s3.duellinksmeta.com/cards/60c2b3aba0e24f2d54a52b32_w360.webp" width=120px>
+    </td>
+    <td>
+        <b>Manju of the Ten Thousand Hands [95492061]</b><br><br>
+        ● <code>🔍 Searcher</code>: Can increase the consistency of searching Ritual Spells or Monsters, but it does not fit as material.<br>
+    </td>
+    <td>
+        0-3x (Optional)
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://s3.duellinksmeta.com/cards/60c2b3aaa0e24f2d54a51d8d_w360.webp" width=120px>
+    </td>
+    <td>
+        <b>Dimensional Fissure [81674782]</b><br><br>
+        ● <code>💣 Floodgate</code>: Another Spell that helps banishing monsters and trigger their effects.<br>
+    </td>
+    <td>
+        0-3x (Optional)
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://s3.duellinksmeta.com/cards/60c2b3aaa0e24f2d54a51d8d_w360.webp" width=120px>
+    </td>
+    <td>
+        <b>Leviair the Sea Dragon [95992081]</b><br><br>
+        ● <code>⚰️ Revival</code>: Special Summons your banished monsters.<br>
+    </td>
+    <td>
+        0-1x (Optional)
+    </td>
+</tr>
+</table>
 </details>
 
 <br>
 
 ## Combos
 <details>
-    <summary>Combo #1 - Contractor's Pandora</summary>
+    <summary><b>#1 Start Hand:</b> "Contractor's Pandora" + "Owl, the Black Winged Chain"</summary>
+    <br>
     <table>
         <tr>
             <td valign="center">
@@ -332,7 +559,7 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
                 +
             </td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/placeholder.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/placeholder.jpg" height=95px width=65px><br>
                 <sup>Special any monster</sup>
             </td>
             <td colspan="4"></td>
@@ -538,7 +765,7 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
 <br>
 
 <details>
-    <summary>Combo #2 - Oz or Gil Starter</summary>
+    <summary><b>#2 Start Hand:</b> "Oz Vessalius" + 1 Ritual Spell OR "Gilbert Nightray" + 1 Ritual monster</summary>
     <table>
         <tr>
             <td valign="center">
@@ -629,9 +856,7 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
         </tr>
         <tr>
             <td colspan="10">
-                <br>
                 → Proceed with Step 5 of Combo #1
-                <br>
             </td>
         </tr>
     </table>
@@ -640,7 +865,7 @@ The **Grimm Chain** archetype focuses mainly on Ritual Summons. All Main Deck **
 <br>
 
 <details>
-    <summary>Combo #3 - Eques + Abyss Combo</summary>
+    <summary><b>#3 Combo:</b> "Eques" + "Abyss of the Grimm Chain"</summary>
     <table>
         <tr>
             <td valign="center">
