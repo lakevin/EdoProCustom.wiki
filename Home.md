@@ -9,12 +9,45 @@ Welcome to the Edopro Custom Card wiki! Here you can find details about each arc
 
 ### Personal Tier List
 
-#### Competitive
-- Protectrix
-- Draconier
-
-#### Rogue
-- Grimm Chain
-
-#### Fun
-- Cosmoverse
+<table>
+  <tr>
+    <td>
+      🌕🌕🌕🌕🌕
+    </td>
+    <td>
+      Protectrix
+    </td>
+  </tr>
+  <tr>
+    <td>
+      🌕🌕🌕🌕🌑
+    </td>
+    <td>
+      Draconier
+    </td>
+  </tr>
+  <tr>
+    <td>
+      🌕🌕🌕🌑🌑
+    </td>
+    <td>
+      Grimm Chain, Cosmoverse
+    </td>
+  </tr>
+  <tr>
+    <td>
+      🌕🌕🌑🌑🌑
+    </td>
+    <td>
+      -
+    </td>
+  </tr>
+  <tr>
+    <td>
+      🌕🌑🌑🌑🌑
+    </td>
+    <td>
+      -
+    </td>
+  </tr>
+</table>
