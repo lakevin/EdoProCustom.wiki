@@ -12,7 +12,7 @@ The **Draconier** archetype uses [Pendulum Monsters](https://yugioh.fandom.com/w
 
 
 ### Strategy
-The strategy of the <b>Draconier</b> archetype is to Summon as many as possible Level 4 <b>Draconier</b> monsters to use their search effect to add enough Pendulum Monsters to your hand. Pendulum Monsters are really important setup the Pendulum Zones. I call this procedure "looping". All Level 4 <b>Draconier</b> monsters can start the "loop". <b>Draconier Summoner, Madrago</b> is the best starter of this deck. It can Special Summon 1 Level 4 "Draconier" monster for free. Especially <b>Draconier Snakesnare</b> or <b>Draconier Nimbleclaw</b> are good targets to Special Summon here. <b>Draconier's Lost World</b> can extend this combo easily.
+The strategy of the <b>Draconier</b> archetype is to Summon as many as possible Level 4 <b>Draconier</b> monsters to use their search effect to add as many as possible Pendulum Monsters to your hand. Pendulum Monsters are really important in this deck to setup the Pendulum Zones. Each Level 4 <b>Draconier</b> monsters can be used to cycle through the deck. <b>Draconier Summoner, Madrago</b> is the best starter of this deck. It can Special Summon 1 Level 4 "Draconier" monster for free. Especially <b>Draconier Snakesnare</b> or <b>Draconier Nimbleclaw</b> are good targets to Special Summon here. <b>Draconier's Lost World</b> can extend this combo easily.
 
 <b>Draconier Snakesnare</b> searches a copy of <b>Draconier Infernir</b>, that is good protection against targeting effects. When <b>Draconier Snakesnare</b> is returned to the hand, you can Special Summon <b>Draconier Nimbleclaw</b> or <b>Draconier Nightshade</b> to continue the combo.
 
