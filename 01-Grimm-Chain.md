@@ -329,10 +329,10 @@ The Xyz monsters of this archetype can extend the with Monster Removal and Effec
 </tr>
 <tr>
     <td>
-        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000008.jpg" width=120px>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/960000010.jpg" width=120px>
     </td>
     <td>
-        <b>Contractor Counterattack [960000008]</b><br><br>
+        <b>Contractor Counterattack [960000010]</b><br><br>
         ● <code>☠️ Monster Removal</code>+<code>🌪 Spell/Trap Removal</code>: When you banish a "Grimm Chain" monster you control, you can banish 1 card your oppoenent controls.<br>
     </td>
     <td>
@@ -506,7 +506,7 @@ The Xyz monsters of this archetype can extend the with Monster Removal and Effec
 </tr>
 <tr>
     <td>
-        <img src="https://s3.duellinksmeta.com/cards/60c2b3aaa0e24f2d54a51d8d_w360.webp" width=120px>
+        <img src="https://s3.duellinksmeta.com/cards/60c2b3aba0e24f2d54a5296f_w360.webp" width=120px>
     </td>
     <td>
         <b>Leviair the Sea Dragon [95992081]</b><br><br>
