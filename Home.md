@@ -7,8 +7,8 @@ Welcome to the Edopro Custom Card wiki! Here you can find details about each arc
 * [Draconier](https://github.com/lakevin/EdoProCustom/wiki/03-Draconier) - This archetype is a Pendulum and Xyz-related combo deck. This archetype represents mages who use summoning magic to summon evolutions of dragons, which became stronger by returning the pre-evolution to the owner's hand. This activates powerful effects that protect the Normal Pendulum monsters during their evolution.
 * [Cosmoverse](https://github.com/lakevin/EdoProCustom/wiki/04-Cosmoverse) - This deck is a support for the old iconic "Cosmo Queen" card. A new archetype named "Cosmoverse" was developed to support this card. The engine of this archetype are inspired by the "Dark Magician" and the "ZW - Zexal Weapon" archetypes. To make a playable deck with a Normal Monster, various "Cosmo Queen" monsters were added, including Extra Deck monsters. Besides these boss monsters, monsters with equipment effects were added to protect the "Cosmo Queen".
 
-### Personal Tier List
-
+### Tier List
+This ranking contains only custom archtypes and was evaluated based on duels against other custom archtypes.
 <table>
   <tr>
     <td>
