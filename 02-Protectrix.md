@@ -2,8 +2,9 @@
 1. [Overview](#overview)
 2. [Personal Deck Rating](#personal-deck-rating)
 3. [Cards](#cards)
-4. [Combos](#combos)
-5. [Example Decks](#example-decks)
+4. [Strategy](#strategy)
+5. [Combos](#combos)
+6. [Example Decks](#example-decks)
 
 <br>
 
@@ -27,249 +28,494 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
 <details>
 <summary>Show / Hide</summary>
 
-<table><tr><td width=1080px>
-
-<p><b>Protectrix Claymore</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000001.jpg" height=137px width=94px>
-<p>It's the <b>one card combo</b> of the deck. When <b>[Summoned]</b> its milling <b>Protectrix</b> Trap Cards. When <b>[Destroyed]</b> its Special Summon 1 Level 4 <b>Protectrix</b> monster from Deck.</p>
-<p><b>Suggested Amount: 3x</b></p>
-
-<br>
-
-<p><b>Protectrix Halberd</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000002.jpg" height=137px width=94px>
-<p>This card is an extender and can <b>[Special Summon]</b> itself by banishing 1 <b>Protectrix</b> Trap card from GY. When <b>[Destroyed]</b>: add to hand 1 "Protectrix" monster from the GY.</p>
-<p><b>Suggested Amount: 0-1x</b></p>
-
-<br>
-
-<p><b>Protectrix Pendulum</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000003.jpg" height=137px width=94px>
-<p>This card is an extender and can [Special Summon] itself by banishing 1 Protectrix Trap card from GY. Also this card can destroy 1 face-up card you control to [Search] and Set a Protectrix Trap card from your deck. This effect is important to trigger [Destroyed] effects.</p>
-<p><b>Suggested Amount: 2-3x</b></p>
-
-<br>
-
-<p><b>Protectrix Musket</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000004.jpg" height=137px width=94px>
-<p>This card is an extender: It can be [Special Summon] (from hand) by banishing 2 Protectrix Trap card from GY. This card can banish monster cards with interuption or negation effects temporary. Also it can attack directly, but the damage is halved.</p>
-<p><b>Suggested Amount: 0-1x</b></p>
-
-<br>
-
-<p><b>Protectrix Sythe</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000007.jpg" height=137px width=94px>
-<p>This card is an extender and can <b>[Special Summon]</b> itself by banishing 1 <b>Protectrix</b> Trap card from GY. When <b>[Destroyed]</b>: add to hand 1 "Protectrix" monster from the GY.</p>
-<p><b>Suggested Amount: 2-3x</b></p>
-
-<br>
-
-<p><b>Protectrix Spear</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000008.jpg" height=137px width=94px>
-<p>This card is an extender and can <b>[Special Summon]</b> itself by banishing 1 <b>Protectrix</b> Trap card from GY. When <b>[Destroyed]</b>: add to hand 1 "Protectrix" monster from the GY.</p>
-<p><b>Suggested Amount: 3x</b></p>
-
-<br>
-
-<p><b>Protectrix Greatsword</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000023.jpg" height=137px width=94px>
-<p>① If you control no monsters, you can Special Summon this card (from your hand). You can only Special Summon "Protectrix Greatsword" once per turn this way.
-② (Quick Effect) You can Tribute this card; reveal 3 "Protectrix" Trap cards with different names from your Deck, your opponent randomly add 1 of them to your hand, and send the rest to the Graveyard.
-③ If this card is destroyed: You can add 1 "Protectrix" monster from your Deck to your hand, except "Protectrix Greatsword".
-You can only use effect ② and ③ of "Protectrix Greatsword" once per turn.</p>
-<p><b>Suggested Amount: 3x</b></p>
-
-</td></tr></table>
+<table>
+<tr>
+    <td>
+        Image&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>
+        Informations&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>Suggested Amount</td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000001.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Claymore [955000001]</b><br><br>
+        ● <code>🚀 Starter</code>+<code>🧩 Combo</code>: Mills a "Protectrix" Trap card.<br>
+        ● <code>⚰️ Revival</code>: Special Summon 1 Level 4 "Protectrix" monster from Deck.<br>
+    </td>
+    <td>
+        3x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000002.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Halberd [955000002]</b><br><br>
+        ● <code>➕ Extender</code>: Special Summon itself by banishing 1 "Protectrix" Trap.<br>
+        ● <code>♻️ Recycle</code>: Add 1 Level 4 "Protectrix" monster from your GY to the hand.<br>
+    </td>
+    <td>
+        0-1x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000003.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Pendulum [955000003]</b><br><br>
+        ● <code>➕ Extender</code>: Special Summon itself by banishing 1 "Protectrix" Trap.<br>
+        ● <code>🧩 Combo</code>: Destroys 1 card you control to set a "Protectrix" Trap.<br>
+    </td>
+    <td>
+        2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000004.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Musket [955000004]</b><br><br>
+        ● <code>➕ Extender</code>: Special Summon itself by banishing 2 "Protectrix" Traps.<br>
+        ● <code>☠️ Monster Removal</code>: Banishes itself and 1 of your opponent's monsters temporary.<br>
+    </td>
+    <td>
+        0-1x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000007.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Sythe [955000007]</b><br><br>
+        ● <code>➕ Extender</code>: Special Summon itself by banishing 1 "Protectrix" Traps.<br>
+        ● <code>⚰️ Revival</code>: Special Summon 1 "Protectrix" monster from your GY.<br>
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000008.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Spear [955000008]</b><br><br>
+        ● <code>➕ Extender</code>: Special Summon itself by banishing 1 "Protectrix" Traps.<br>
+        ● <code>🔍 Searcher</code>: Add 1 "Protectrix" Spell from your Deck to the hand.<br>
+    </td>
+    <td>
+        3x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000023.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Greatsword [955000023]</b><br><br>
+        ● <code>➕ Extender</code>: Special Summon itself when you control no monsters.<br>
+        ● <code>🚀 Starter</code>+<code>🧩 Combo</code>: Uses 3 "Protectrix" Traps (2 are milled & 1 is added to the hand).<br>
+    </td>
+    <td>
+        3x
+    </td>
+</tr>
+</table>
 </details>
 
 ### **Core Spells**
 <details>
 <summary>Show / Hide</summary>
-<table><tr><td>
-
-<p><b>Protectrix Grand Operation</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000014.jpg" height=137px width=94px>
-<p><b>[Search]</b> for <b>Protectrix</b> monsters. When you control no monsters you can even <b>[Special Summon]</b> this monster. Tip: Using this card before Summoning any monsters to have a guaranteed Special Summon. 2 copies could be fine, because its hard once per turn.</p>
-<p><b>Suggested Amount: 2-3x</b></p>
-
-<br>
-
-<p><b>Protectrix Wing Transformation</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000015.jpg" height=137px width=94px>
-<p>The Fusion Spell of this archetype. This Fusion Spell can recycle itself in the Graveyard by shuffeling itself into the Deck, then you can draw 1 card.</p>
-<p><b>Suggested Amount: 1-2x</b></p>
-
-<br>
-
-<p><b>Protectrix Command Center</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000021.jpg" height=137px width=94px>
-<p>The powerful Field Spell of this archetype, which gives an ATK/DEF boost. Also it has a destruction effect to trigger the effects of "Protectrix Claymore" or "Protectrix Halberd" or its own <b>[Destroyed]</b> effect, which allows you to Special Summon any <b>Protectrix</b> monster from your Deck.</p>
-<p><b>Suggested Amount: 2-3x</b></p>
-
-</td></tr></table>
+<table>
+<tr>
+    <td>
+        Image&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>
+        Informations&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>Suggested Amount</td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000014.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Grand Operation [955000014]</b><br><br>
+        ● <code>🚀 Starter</code>+<code>🧩 Combo</code>: If you control no monsters: Special Summon 1 Level 4 or lower "Protectrix" monster from your Deck.<br>
+        ● <code>🚀 Starter</code>+<code>🔍 Searcher</code>: OR: Add 1 Level 4 or lower "Protectrix" monster to your hand.<br>
+    </td>
+    <td>
+        2-3x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000015.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Wing Transformation [955000015]</b><br><br>
+        ● <code>🌀 Fusion</code>: The main fusion card of this Deck.<br>
+        ● <code>♻️ Recycle</code>: Can recycle itself, including a draw.<br>
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000021.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Command Center [955000021]</b><br><br>
+        ● <code>ATK Boost</code>: +300 ATK/DEF.<br>
+        ● <code>🧩 Combo</code>: When this card is destroyed: Special Summon 1 "Protectrix" monster from Deck.<br>
+        ● <code>♻️ Recycle</code>: Recycles banished "Protectrix" Traps by attaching them to Xyz monsters.<br>
+    </td>
+    <td>
+        2-3x
+    </td>
+</tr>
+</table>
 </details>
 
 ### **Core Traps**
 <details>
 <summary>Show / Hide</summary>
-<table><tr><td>
-
-<p><b>Protectrix Explosion</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000010.jpg" height=137px width=94px>
-<p>A "Trap Hole" inspired card, that destroy any opponent monster on summon. It's also a Trap/Spell removal card, which triggers when this card is sent from the deck to the GY.</p>
-<p><b>Suggested Amount: 2x</b></p>
-
-<br>
-
-<p><b>Protectrix Rampage</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000011.jpg" height=137px width=94px>
-<p>This card is the ultimative go secound card, because it can break opponent boards with the help of "Claymore Protectrix" effect. Also it can punish your opponent, when a Protectrix monster is [Destroyed] by battle or opponent card effects.</p>
-<p><b>Suggested Amount: 2x</b></p>
-
-<br>
-
-<p><b>Protectrix Thunder Strike</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000012.jpg" height=137px width=94px>
-<p>The Protectrix version of a archetype specific negation Trap card. Also it can recycle Protectrix from your Graveyard, when sent from the deck to the GY.</p>
-<p><b>Suggested Amount: 2-3x</b></p>
-
-<br>
-
-<p><b>Protectrix Emergency Call</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000013.jpg" height=137px width=94px>
-<p>This card is a [Protection] and [Stall] card with the powerful effect of summoning any Protectrix Fusion monster from your Extra Deck without materials. Be careful because the Fusion monster is [Destroyed] at the end of your opponents turn.</p>
-<p><b>Suggested Amount: 1-2x</b></p>
-
-<br>
-
-<p><b>Protectrix Reincarnation</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000020.jpg" height=137px width=94px>
-<p>This card can be used to Special Summon Protectrix monsters from your GY by using the effect of "Protectrix Wiretap". Moreover it can be used to recycle banished Protectrix Trap cards.</p>
-<p><b>Suggested Amount: 1-2x</b></p>
-
-<br>
-
-<p><b>Protectrix Wrath</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000022.jpg" height=137px width=94px>
-<p>This card is an extender for the Protectrix archetype. One of the best options when going first to build up bigger board. But it can only be used to SPecial Summon Protectrix monsters.</p>
-<p><b>Suggested Amount: 2x</b></p>
-
-</td></tr></table>
+<table>
+<tr>
+    <td>
+        Image&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>
+        Informations&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>Suggested Amount</td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000010.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Explosion [955000010]</b><br><br>
+        ● <code>☠️ Destruction</code>: [Field] Destroys 1 Summoned monster.<br>
+        ● <code>🌪 Spell/Trap</code>: [Grave] Destroys 1 Spell/Trap card.<br>
+    </td>
+    <td>
+        2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000011.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Rampage [955000011]</b><br><br>
+        ● <code>☠️ Destruction</code>: [Field] Destroys up to 2 Attacking monsters.<br>
+        ● <code>☠️ Destruction</code>: [Grave] Destroys 1 card on each side of the field.<br>
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000012.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Thunder Strike [955000012]</b><br><br>
+        ● <code>🚫 Negate</code>: [Field] Negate the effects of a monsters, also its ATK becomes 0.<br>
+        ● <code>♻️ Recycle</code>: [Grave] Shuffle 3 "Protectrix" cards to your Deck, then draw 1 card.<br>
+    </td>
+    <td>
+        2-3x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000013.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Emergency Call [955000013]</b><br><br>
+        ● <code>🧩 Combo</code>: [Field] Special Summon 1 "Protectrix" Fusion monster, but destroy it during the End Phase.<br>
+        ● <code>🔰 Protection</code>: [Grave] You can banish this card to prevent a destruction.<br>
+    </td>
+    <td>
+        2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000020.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Reincarnation [955000020]</b><br><br>
+        ● <code>⚰️ Revival</code>: [Field] Special Summon 1 "Protectrix" monster from your GY.<br>
+        ● <code>♻️ Recycle</code>: [Grave] Recycles 2 banished "Protectrix" Trap cards.<br>
+    </td>
+    <td>
+        1x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000022.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Wrath [955000022]</b><br><br>
+        ● <code>Piercing Damage</code>: [Field] This turn all "Protectrix" monsters inflict piercing damage.<br>
+        ● <code>⚰️ Revival</code>: [Grave] Special Summons itself as an Level 4 "Protectrix" monster.<br>
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+</table>
 </details>
 
 ### **Extra Deck**
 <details>
 <summary>Show / Hide</summary>
-<table><tr><td>
-
-<p><b>Protectrix Laserblade</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000006.jpg" height=137px width=94px>
-<p>2 Level 4 "Protectrix" is an easy condition in the Protectrix archetype and this card helps you to build bigger boards. It can Special Summon any Level 4 Psychic-Type monster from your Deck. For example, this could be used for a Fusion Summon into "Protectrix Zerastia" or "Protectrix Walkyria".</p>
-<p><b>Suggested Amount: 2-3x</b></p>
-
-<br>
-
-<p><b>Protectrix Eagle Eye</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000005.jpg" height=137px width=94px>
-<p>This card can be Special Summened by up-ranking on "Protectrix Laserblade". This card is a great option to interrupt your opponent.</p>
-<p><b>Suggested Amount: 1-2x</b></p>
-
-<br>
-
-<p><b>Protectrix CR-Suit Falcon</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000019.jpg" height=137px width=94px>
-<p>Can easily be Summoned with the effect of "Protectrix Walkyria". Helps you to make your opponent losing 1 card permanently.</p>
-<p><b>Suggested Amount: 1x</b></p>
-
-<br>
-
-<p><b>Protectrix CR-Suit Unicorn</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000024.jpg" height=137px width=94px>
-<p>Once per turn, you can also Xyz Summon "Protectrix CR-Unit Unicorn" by using "Protectrx Eagle Eye" you control as material, except in the turn "Protectrx Eagle Eye" was Special Summoned. You can activate "Protectrix" Trap cards from your hand. And the best effect of this card is an Omni negate.</p>
-<p><b>Suggested Amount: 1x</b></p>
-
-<br>
-
-<p><b>Protectrix Wiretap</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000009.jpg" height=137px width=94px>
-<p>"Protectrix Wiretap" returns 1 banished Protectrix Trap card to your GY and helps to do another Special Summon of a Protectrix monster. Also it as also an option to interrupt your opponent, because you can activate Protectrix Trap cards from your Deck.</p>
-<p><b>Suggested Amount: 1-2x</b></p>
-
-<br>
-
-<p><b>Protectrix Sky Canon</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000016.jpg" height=137px width=94px>
-<p>This card can perform up to two attacks per Battle Phase and helps to push OTKs. When [Destroyed] it recycles banished Protectrix Trap cards.</p>
-<p><b>Suggested Amount: 1x</b></p>
-
-<br>
-
-<p><b>Protectrix Walkyria</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000017.jpg" height=137px width=94px>
-<p>This card enables to build Rank 7 Xyz monsters, like "Protectrix CR-Suit Apocalyptic". When [Fusion Summoned] its [Special Summon] any Protectrix monster with a Level from your GY and make its Level 7.</p>
-<p><b>Suggested Amount: 1-2x</b></p>
-
-<br>
-
-<p><b>Protectrix Zerastia</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000018.jpg" height=137px width=94px>
-<p>The ultimative boss monster of this archetype. This card can return any card your opponent controls to the hand. But you have also to return 1 card you control or in your GY to your hand. So it also helps to recycle Protectrix cards.</p>
-<p><b>Suggested Amount: 1x</b></p>
-<br>
-
-<p><b>Protectrix Stellaria</b></p>
-<img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000025.jpg" height=137px width=94px>
-<p>This card is unaffected by Spell Card effects. Also you can activate each effect of this card, when a Trap card is activated or a Psychic Monster effect is activated:<br>
-● Destroy 1 card on the field.<br>
-● Special Summon 1 Level 4 or lower "Protectrix" monster from your GY.<br>
-● Send 1 "Protectrix" Trap from your Deck to your GY.</p>
-<p><b>Suggested Amount: 1x</b></p>
-
-</td></tr></table>
+<table>
+<tr>
+    <td>
+        Image&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>
+        Informations&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>Suggested Amount</td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000006.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Laserblade [955000006]</b><br><br>
+        2 Level 4 "Protectrix" monsters<br>
+        ● <code>🧩 Combo</code>: Special Summons 1 Level 4 "Protectrix" monster from your Deck.<br>
+        ● <code>☠️ Monster Removal</code>: Banishes monsters that was destroyed by battle.<br>
+    </td>
+    <td>
+        3x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000005.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Eagle Eye [955000005]</b><br><br>
+        3 Level 4 "Protectrix" monsters<br>
+        ● <code>🧩 Combo</code>: Can be Special Summoned by using "Protectrix Laserblade" as material.<br>
+        ● <code>☠️ Destruction</code>+<code>⚡️ Quick Effect</code>: Can destroy any card on the field.<br>
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000019.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix CR-Suit Falcon [955000019]</b><br><br>
+        2 Level 7 "Protectrix" monsters<br>
+        ● <code>🧩 Combo</code>: "Protectrix" Traps can be activated from your hand.<br>
+        ● <code>☠️ Omni Removal</code>+<code>💣 Board-Breaker</code>: Non-target banishment for a card on the field, hand or GY.<br>
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000024.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix CR-Suit Unicorn [955000024]</b><br><br>
+        2 Level 7 "Protectrix" monsters<br>
+        ● <code>🧩 Combo</code>: "Protectrix" Traps can be activated from your hand.<br>
+        ● <code>🚫 Negate</code>+<code>⚡️ Quick Effect</code>: Omni Negate<br>
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000009.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Wiretap [955000009]</b><br><br>
+        2 "Protectrix" monsters<br>
+        ● <code>🧩 Combo</code>: Can use the effect of "Protectrix" Traps by sending them from the Deck to the GY.<br>
+        ● <code>♻️ Recycle</code>: Return 1 banished "Protectrix" Trap to your GY.<br>
+    </td>
+    <td>
+        1x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000016.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Sky Canon [955000016]</b><br><br>
+        2 "Protectrix" monsters<br>
+        ● <code>Multi Attack</code>: This card can perform up to two attacks per Battle Phase.<br>
+        ● <code>♻️ Recycle</code>: It recycles banished Protectrix Trap cards.<br>
+    </td>
+    <td>
+        1x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000017.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Walkyria [955000017]</b><br><br>
+        2 "Protectrix" monsters<br>
+        ● <code>⚰️ Revival</code>+<code>🧩 Combo</code>: Special Summon 1 "Protectrix" monster from your GY and change its Level to 7.<br>
+        (Can be used for a Xyz Summon.)
+    </td>
+    <td>
+        1-2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000018.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Zerastia [955000018]</b><br><br>
+        1 "Protectrix" Xyz monster + 1 Psychic-Type monster<br>
+        ● <code>⚰️ Revival</code>+<code>🧩 Combo</code>: Special Summon 1 "Protectrix" monster from your GY and change its Level to 7.<br>
+        (Can be used for a Xyz Summon.)
+    </td>
+    <td>
+        1x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000025.jpg" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Stellaria [955000025]</b><br><br>
+        1 "Protectrix" Xyz monster + 2 "Protectrix" monsters<br>
+        ● <code>🔰 Protection</code>: This card is unaffected by Spell Card effects.<br>
+        ● <code>☠️ Destruction</code>: 1 card on the field.<br>
+        ● <code>⚰️ Revival</code>: Special Summon 1 Level 4 or lower "Protectrix" monster from your GY.<br>
+        ● <code>🧩 Combo</code>: Send 1 "Protectrix" Trap from your Deck to your GY.<br>
+    </td>
+    <td>
+        1x
+    </td>
+</tr>
+</table>
 </details>
 
 ### **Extentions**
 <details>
 <summary>Show / Hide</summary>
-<table><tr><td>
-
-<p><b>Emergency Teleport</b></p>
-<img src="https://s3.duellinksmeta.com/cards/60c2b3aaa0e24f2d54a51fd1_w360.webp" height=137px width=94px>
-<p>Consistency card to get "Protectrix Claymore" easier on the board.</p>
-<p><b>Suggested Amount: 3x</b></p>
-
-<br>
-
-<p><b>Ghost Ogre & Snow Rabbit</b></p>
-<img src="https://s3.duellinksmeta.com/cards/60c2b3aaa0e24f2d54a5237e_w360.webp" height=137px width=94px>
-<p>A further target for "Emergency Teleport" to interrupt your opponent or perform a Synchro Summon. Also it can be used for Synchro Summonings.</p>
-<p><b>Suggested Amount: 0-3x (Optional)</b></p>
-
-<br>
-
-<p><b>Foolish Burial Goods</b></p>
-<img src="https://s3.duellinksmeta.com/cards/60c2b3aaa0e24f2d54a521e0_w360.webp" height=137px width=94px>
-<p>A tech card to trigger Trap card effects on milling. Also a good alternativ when "Protectrix Claymore" gets negated.</p>
-<p><b>Suggested Amount: 0-1x (Optional)</b></p>
-
-<br>
-
-<p><b>Kashtira Fenrir</b></p>
-<img src="https://s3.duellinksmeta.com/cards/62de2101e9066c4257aa9597_w360.webp" height=137px width=94px>
-<img src="https://s3.duellinksmeta.com/cards/62de2101e9066c4257aa959b_w360.webp" height=137px width=94px>
-<img src="https://s3.duellinksmeta.com/cards/63290d97d4dd6c3fea9b6d9a_w360.webp" height=137px width=94px>
-<img src="https://s3.duellinksmeta.com/cards/62de2101e9066c4257aa959a_w360.webp" height=137px width=94px>
-<img src="https://s3.duellinksmeta.com/cards/63290d97d4dd6c3fea9b6d96_w360.webp" height=137px width=94px>
-<p>Kashtira Engine for alternative plays and interruption.</p>
-
-</td></tr></table>
+<table>
+<tr>
+    <td>
+        Image&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>
+        Informations&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+    </td>
+    <td>Suggested Amount</td>
+</tr>
+<tr>
+    <td>
+        <img src="https://s3.duellinksmeta.com/cards/60c2b3aaa0e24f2d54a51fd1_w360.webp" width=120px>
+    </td>
+    <td>
+        <b>Emergency Teleport [67723438]</b><br><br>
+        ● <code>🚀 Starter</code>+<code>🧩 Combo</code>: Consistency card to get "Claymore" or "Greatsword" easier on the board.<br>
+    </td>
+    <td>
+        3x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://s3.duellinksmeta.com/cards/60c2b3aaa0e24f2d54a5237e_w360.webp" width=120px>
+    </td>
+    <td>
+        <b>Ghost Ogre & Snow Rabbit [59438930]</b><br><br>
+        ● <code>☠️ Destruction</code>+<code>🌀 Tuner</code>: A further target for "Emergency Teleport" to interrupt your opponent or perform a Synchro Summon.<br>
+    </td>
+    <td>
+        0-3x (Optional)
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://s3.duellinksmeta.com/cards/60c2b3aaa0e24f2d54a521e0_w360.webp" width=120px>
+    </td>
+    <td>
+        <b>Foolish Burial Goods [35726888]</b><br><br>
+        ● <code>🧩 Combo</code>: A tech card to milling "Protectrix" Trap cards to activate their [Grave] effects.<br>
+    </td>
+    <td>
+        0-3x (Optional)
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://s3.duellinksmeta.com/cards/62de2101e9066c4257aa9597_w360.webp" width=120px>
+    </td>
+    <td>
+        <b>Kashtira Fenrir [32909498]</b><br><br>
+        ● <code>➕ Extender</code>: Can Special Summon itself.<br>
+        ● <code>🧩 Combo</code>: Is a additional interruption for your opponent's monster effects.<br>
+    </td>
+    <td>
+        0-3x (Optional)
+    </td>
+</tr>
+<tr>
+    <td colspan="3">
+        As Kashtira also have the Psychic-Type, further cards can be added:<br><br>
+        <img src="https://s3.duellinksmeta.com/cards/62de2101e9066c4257aa959b_w360.webp" height=137px width=94px>
+        <img src="https://s3.duellinksmeta.com/cards/63290d97d4dd6c3fea9b6d9a_w360.webp" height=137px width=94px>
+        <img src="https://s3.duellinksmeta.com/cards/62de2101e9066c4257aa959a_w360.webp" height=137px width=94px>
+        <img src="https://s3.duellinksmeta.com/cards/63290d97d4dd6c3fea9b6d96_w360.webp" height=137px width=94px>
+        ...
+    </td>
+</tr>
+</table>
 </details>
+
+<br>
+
+## Strategy
+
+The main starters of this deck are "Protectrix Claymore" and "Protectrix Greatsword", which can also be searched by "Emergancy Teleport" and/or "Protectrix Grand Operation". When you **Going First** then "Protectrix Wrath" can be a good target to mill, because it is an extender and helps to Xyz Summon into "Protectrix Laserblade". When **Going Second** then "Protectrix Rampage" or "Protectrix Emergancy Call" can be milled to destroy 1 of your opponent's cards or get a destruction protection.
+
+Another core card is "Protectrix Spear", that searches for any "Protectrix" Spell Card especially "Protectrix Wing Transforamtion", which is the Fusion card of this deck. The best Fusion Monster to summon depends on the situation. If it is possible to summon "Protectrix Stellaria", then it is the best monster you can summon. Otherwise, you can summon "Protectrix Zerastia" as this card is hard to destroy and can also interrupt your opponent. "Protectrix Walkyria" is also an option to perform a Rank 7 Xyz Summon afterwards.
+
+<i>Note: After the board has been set up, "Protectrix Eagleeye" can be overlayed on "Protectrix Laserblade".</i>
 
 <br>
 
 ## Combos
 <details>
-    <summary>Going First #1</summary>
+    <summary><b>#1 Going First:</b> "E-Tele" or "Protectrix Grand Operation" + "Protectrix Pendulum"</summary>
     <table>
         <tr>
             <td valign="center">
@@ -474,7 +720,7 @@ You can only use effect ② and ③ of "Protectrix Greatsword" once per turn.</p
                 =>
             </td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/placeholder.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/placeholder.jpg" height=95px width=65px><br>
                 Draw/Return
             </td>
             <td align="center">
@@ -531,7 +777,7 @@ You can only use effect ② and ③ of "Protectrix Greatsword" once per turn.</p
                 +
             </td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/placeholder.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/placeholder.jpg" height=95px width=65px><br>
                 <sup><sub>Psychic monster</sub></sup>
             </td>
             <td align="center">
@@ -553,7 +799,7 @@ You can only use effect ② and ③ of "Protectrix Greatsword" once per turn.</p
                 =>
             </td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/placeholder.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/placeholder.jpg" height=95px width=65px><br>
                 Draw +1
             </td>
             <td colspan="6">&nbsp;</td>
@@ -593,7 +839,7 @@ You can only use effect ② and ③ of "Protectrix Greatsword" once per turn.</p
 <br>
 
 <details>
-    <summary>Going First #2</summary>
+    <summary><b>#2 Going First:</b> "Protectrix Claymore" + "Protectrix Grand Operation"</summary>
     <table>
         <tr>
             <td valign="center">
@@ -768,7 +1014,7 @@ You can only use effect ② and ③ of "Protectrix Greatsword" once per turn.</p
                 =>
             </td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/placeholder.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/placeholder.jpg" height=95px width=65px><br>
                 Draw/Return
             </td>
             <td align="center">
@@ -920,7 +1166,7 @@ You can only use effect ② and ③ of "Protectrix Greatsword" once per turn.</p
 <br>
 
 <details>
-    <summary>Going Secound #1</summary>
+    <summary><b>#3 Going Second:</b> "Protectrix Claymore"</summary>
     <table>
         <tr>
             <td valign="center">
@@ -974,7 +1220,7 @@ You can only use effect ② and ③ of "Protectrix Greatsword" once per turn.</p
                 +
             </td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/placeholder.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/placeholder.jpg" height=95px width=65px><br>
                 Destroy <sup><sub>(Oponnent)</sub></sup>
             </td>
         </tr>
@@ -1137,7 +1383,7 @@ You can only use effect ② and ③ of "Protectrix Greatsword" once per turn.</p
                 =>
             </td>
             <td align="center">
-                <img src="https://github.com/lakevin/EdoProCustom/blob/main/assets/placeholder.jpg" height=95px width=65px><br>
+                <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/placeholder.jpg" height=95px width=65px><br>
                 Draw/Return
             </td>
             <td align="center">
