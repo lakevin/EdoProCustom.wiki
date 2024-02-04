@@ -25,40 +25,68 @@ This ranking contains only custom archtypes and was evaluated based on duels aga
     <td>
       🌕🌕🌕🌕🌕
     </td>
-    <td>
-      Protectrix
+    <td align="center">
+      <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/protectrix_cover.jpg" width="64"><br>
+      Protectrix<br>
+      <sup>(+ Kashtira)</sup>
     </td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
   </tr>
   <tr>
     <td>
       🌕🌕🌕🌕🌑
     </td>
-    <td>
-      Draconier
+    <td align="center">
+      <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/draconier_cover.jpg" width="64"><br>
+      Draconier<br>
     </td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
   </tr>
   <tr>
     <td>
       🌕🌕🌕🌑🌑
     </td>
-    <td>
-      Grimm Chain, Cosmoverse
+    <td align="center">
+      <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/grimm_chain_cover.jpg" width="64"><br>
+      Grimm Chain<br>
     </td>
+    <td align="center">
+      <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/cosmoverse_cover.jpg" width="64"><br>
+      Cosmoverse<br>
+    </td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
   </tr>
   <tr>
     <td>
       🌕🌕🌑🌑🌑
     </td>
-    <td>
-      -
-    </td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
   </tr>
   <tr>
     <td>
       🌕🌑🌑🌑🌑
     </td>
-    <td>
-      -
-    </td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
   </tr>
 </table>
