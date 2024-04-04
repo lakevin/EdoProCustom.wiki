@@ -23,10 +23,10 @@ Another core monster card is <b>Draconier Nightshade</b>, which can help to setu
 <br>
 
 ## Personal Deck Rating
-`Consistency: 🌕🌕🌕🌗🌑`<br>
+`Consistency: 🌕🌕🌕🌕🌑`<br>
 `Offensive:   🌕🌕🌕🌕🌗`<br>
 `Defensive:   🌕🌕🌕🌕🌑`<br>
-`Recovery:    🌕🌕🌕🌑🌑`<br>
+`Recovery:    🌕🌕🌕🌕🌑`<br>
 `Versatility: 🌕🌕🌕🌕🌑`<br>
 `Simplicity:  🌕🌕🌑🌑🌑`<br>
 
