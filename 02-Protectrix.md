@@ -15,7 +15,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
 
 ## Personal Deck Rating
 `Consistency: 🌕🌕🌕🌕🌗`<br>
-`Offensive:   🌕🌕🌕🌕🌑`<br>
+`Offensive:   🌕🌕🌕🌕🌗`<br>
 `Defensive:   🌕🌕🌕🌕🌕`<br>
 `Recovery:    🌕🌕🌕🌕🌑`<br>
 `Versatility: 🌕🌕🌕🌕🌑`<br>
@@ -95,7 +95,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
         <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000007.jpg" width=120px>
     </td>
     <td>
-        <b>Protectrix Sythe [955000007]</b><br><br>
+        <b>Protectrix Scythe [955000007]</b><br><br>
         ● <code>➕ Extender</code>: Special Summon itself by banishing 1 "Protectrix" Traps.<br>
         ● <code>⚰️ Revival</code>: Special Summon 1 "Protectrix" monster from your GY.<br>
     </td>
@@ -331,7 +331,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
         <b>Protectrix CR-Suit Falcon [955000019]</b><br><br>
         2 Level 7 "Protectrix" monsters<br>
         ● <code>🧩 Combo</code>: "Protectrix" Traps can be activated from your hand.<br>
-        ● <code>☠️ Omni Removal</code>+<code>💣 Board-Breaker</code>: Non-target banishment for a card on the field, hand or GY.<br>
+        ● <code>☠️ Removal</code>+<code>💣 Board-Breaker</code>: Non-target banishment for a card on the field, hand or GY.<br>
     </td>
     <td>
         1-2x
@@ -385,7 +385,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     </td>
     <td>
         <b>Protectrix Walkyria [955000017]</b><br><br>
-        2 "Protectrix" monsters<br>
+        1 "Protectrix" monsters + 1 Psychic monster<br>
         ● <code>⚰️ Revival</code>+<code>🧩 Combo</code>: Special Summon 1 "Protectrix" monster from your GY and change its Level to 7.<br>
         (Can be used for a Xyz Summon.)
     </td>
@@ -400,7 +400,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     <td>
         <b>Protectrix Zerastia [955000018]</b><br><br>
         1 "Protectrix" Xyz monster + 1 Psychic-Type monster<br>
-        ● <code>⚰️ Revival</code>+<code>🧩 Combo</code>: Special Summon 1 "Protectrix" monster from your GY and change its Level to 7.<br>
+        ● <code>☠️ Removal</code>+<code>♻️ Recycle</code>: Return 1 card on each side of the field to the hands.<br>
         (Can be used for a Xyz Summon.)
     </td>
     <td>
