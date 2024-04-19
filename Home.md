@@ -51,61 +51,76 @@ Spirits can unleash their full power.
 ### Tier List
 This ranking contains only custom archtypes and was evaluated based on duels against other custom archtypes.
 <table>
-<tr>
-    <td>
-        Tier 1
-    </td>
-    <td align="center">
-        <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/protectrix_cover.jpg" width="64"><br>
-        Protectrix<br>
-        <sup>(+ Kashtira)</sup>
-    </td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-</tr>
-<tr>
-    <td>
-        Tier 2
-    </td>
-    <td align="center">
-        <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/draconier_cover.jpg" width="64"><br>
-        Draconier<br>
-    </td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-</tr>
-<tr>
-    <td>
-        Tier 3
-    </td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-</tr>
-<tr>
-    <td>
-        Rogue
-    </td>
-    <td align="center">
-        <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/grimm_chain_cover.jpg" width="64"><br>
-        Grimm Chain<br>
-    </td>
-    <td align="center">
-        <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/cosmoverse_cover.jpg" width="64"><br>
-        Cosmoverse<br>
-    </td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-</tr>
-</table>
+    <tr>
+        <td>
+            Tier 1
+        </td>
+        <td align="center">
+            <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/kniguard_cover.jpg" width="64"><br>
+            Kniguard<br>
+            <sup>(+ Holy Grail)</sup>
+        </td>
+        <td align="center">
+            <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/warflame_cover.jpg" width="64"><br>
+            Warflame<br>
+            <sup>(+ Holy Grail)</sup>
+        </td>
+        <td align="center"></td>
+        <td align="center"></td>
+        <td align="center"></td>
+        <td align="center"></td>
+    </tr>
+    <tr>
+        <td>
+            Tier 2
+        </td>
+        <td align="center">
+            <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/shadowblade_cover.jpg" width="64"><br>
+            Shadowblade<br>
+            <sup>(+ Holy Grail)</sup>
+        </td>
+        <td align="center">
+            <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/protectrix_cover.jpg" width="64"><br>
+            Protectrix<br>
+            <sup>(+ Kashtira)</sup>
+        </td>
+        <td align="center"></td>
+        <td align="center"></td>
+        <td align="center"></td>
+        <td align="center"></td>
+    </tr>
+    <tr>
+        <td>
+            Tier 3
+        </td>
+        <td align="center">
+            <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/draconier_cover.jpg" width="64"><br>
+            Draconier<br>
+        </td>
+        <td align="center">
+            <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/hi_tech_cover.jpg" width="64"><br>
+            Hi-Tech<br>
+        </td>
+        <td align="center"></td>
+        <td align="center"></td>
+        <td align="center"></td>
+        <td align="center"></td>
+    </tr>
+    <tr>
+        <td>
+            Rogue
+        </td>
+        <td align="center">
+            <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/grimm_chain_cover.jpg" width="64"><br>
+            Grimm Chain<br>
+        </td>
+        <td align="center">
+            <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/cosmoverse_cover.jpg" width="64"><br>
+            Cosmoverse<br>
+        </td>
+        <td align="center"></td>
+        <td align="center"></td>
+        <td align="center"></td>
+        <td align="center"></td>
+    </tr>
+    </table>
