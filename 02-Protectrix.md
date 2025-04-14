@@ -9,14 +9,14 @@
 <br>
 
 ## Overview
-The **Protectrix** archetype is centered on milling Trap Cards from the player's Deck to trigger powerful effects. All Main Deck **Protectrix** monsters can Special Summon itself from the hand, by banishing a number of **Protectrix** Trap Cards from the Graveyard, except "Protectrix Claymore". Moreover most of the **Protectrix** monsters have trigger effects, when they are destroyed. The Extra Deck is focused to perform Fusion and Xyz Summons, but can be extented by generic Link and Synchro monsters.
+The **Protectrix** archetype is centered on milling Trap Cards from the player's Deck to trigger powerful effects. Most **Protectrix** monsters from the Main Deck can Special Summon itself from the hand, by banishing a number of **Protectrix** Trap Cards from the Graveyard. Moreover most of the **Protectrix** monsters have trigger effects, when they are destroyed. The Extra Deck is focused to perform Fusion and Xyz Summons, but can be extented by generic Link and Synchro monsters.
 
 <br>
 
 ## Personal Deck Rating
 `Consistency: 🌕🌕🌕🌕🌗`<br>
-`Offensive:   🌕🌕🌕🌕🌗`<br>
-`Defensive:   🌕🌕🌕🌕🌕`<br>
+`Offensive:   🌕🌕🌕🌕🌑`<br>
+`Defensive:   🌕🌕🌕🌕🌗`<br>
 `Recovery:    🌕🌕🌕🌕🌑`<br>
 `Versatility: 🌕🌕🌕🌕🌑`<br>
 `Simplicity:  🌕🌕🌕🌗🌑`<br>
@@ -109,11 +109,19 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     </td>
     <td>
         <b>Protectrix Spear [955000008]</b><br><br>
-        ● <code>➕ Extender</code>: Special Summon itself by banishing 1 "Protectrix" Traps.<br>
-        ● <code>🔍 Searcher</code>: Add 1 "Protectrix" Spell from your Deck to the hand.<br>
+        <ul>
+            <li>
+                <code>➕ Extender</code>:<br>
+                You can Special Summon this card (from your hand) by banishing 1 "Protectrix" Trap cards from your GY.
+            </li>
+            <li>
+                <code>🔍 Searcher</code>+<code>🧩 Combo</code>:<br>
+                If this card is Normal or Special Summoned: Draw 1 card, then, you can shuffle 1 card from your hand into the Deck, then add 1 "Protectrix" Spell Card from your Deck to your hand.
+            </li>
+        </ul>
     </td>
     <td>
-        3x
+        2-3x
     </td>
 </tr>
 <tr>
@@ -122,8 +130,16 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     </td>
     <td>
         <b>Protectrix Greatsword [955000023]</b><br><br>
-        ● <code>➕ Extender</code>: Special Summon itself when you control no monsters.<br>
-        ● <code>🚀 Starter</code>+<code>🧩 Combo</code>: Uses 3 "Protectrix" Traps (2 are milled & 1 is added to the hand).<br>
+        <ul>
+            <li>
+                <code>➕ Extender</code>:<br>
+                If you control no monsters, you can Special Summon this card (from your hand).
+            </li>
+            <li>
+                <code>🚀 Starter</code>+<code>🧩 Combo</code>:<br>
+                You can Tribute this card; reveal 3 "Protectrix" Trap cards with different names from your Deck, your opponent randomly add 1 of them to your hand, and send the rest to the Graveyard.
+            </li>
+        </ul>
     </td>
     <td>
         3x
@@ -151,11 +167,19 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     </td>
     <td>
         <b>Protectrix Grand Operation [955000014]</b><br><br>
-        ● <code>🚀 Starter</code>+<code>🧩 Combo</code>: If you control no monsters: Special Summon 1 Level 4 or lower "Protectrix" monster from your Deck.<br>
-        ● <code>🚀 Starter</code>+<code>🔍 Searcher</code>: OR: Add 1 Level 4 or lower "Protectrix" monster to your hand.<br>
+        <ul>
+            <li>
+                <code>🚀 Starter</code>+<code>🧩 Special Summon</code>:<br>
+                If you control no monsters: Special Summon 1 Level 4 or lower "Protectrix" monster from your Deck.
+            </li>
+            <li>
+                <code>🚀 Starter</code>+<code>🔍 Searcher</code>:<br>
+                Add 1 Level 4 or lower "Protectrix" monster to your hand.
+            </li>
+        </ul>
     </td>
     <td>
-        2-3x
+        3x
     </td>
 </tr>
 <tr>
@@ -164,8 +188,15 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     </td>
     <td>
         <b>Protectrix Wing Transformation [955000015]</b><br><br>
-        ● <code>🌀 Fusion</code>: The main fusion card of this Deck.<br>
-        ● <code>♻️ Recycle</code>: Can recycle itself, including a draw.<br>
+        <ul>
+            <li>
+                <code>🌀 Fusion Spell</code>:
+            </li>
+            <li>
+                <code>♻️ Recycle</code>+<code>Draw</code>:<br>
+                If this card is in your GY: You can shuffle it into your the Deck, then draw 1 card.
+            </li>
+        </ul>
     </td>
     <td>
         1-2x
@@ -177,9 +208,20 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     </td>
     <td>
         <b>Protectrix Command Center [955000021]</b><br><br>
-        ● <code>ATK Boost</code>: +300 ATK/DEF.<br>
-        ● <code>🧩 Combo</code>: When this card is destroyed: Special Summon 1 "Protectrix" monster from Deck.<br>
-        ● <code>♻️ Recycle</code>: Recycles banished "Protectrix" Traps by attaching them to Xyz monsters.<br>
+        <ul>
+            <li>
+                <code>ATK Boost</code>:<br>
+                All "Protectrix" monsters you control gain 300 ATK and DEF.
+            </li>
+            <li>
+                <code>🧩 Combo Starter</code>:<br>
+                Destroy 1 face-up card you control, then you can Set 1 "Protectrix" Trap from your GY.
+            </li>
+            <li>
+                <code>♻️ Trap Recovery</code>:<br>
+                Attach 1 of your banished "Protectrix" Trap cards to 1 face-up "Protectrix" Xyz Monster you control.
+            </li>
+        </ul>
     </td>
     <td>
         2-3x
@@ -207,11 +249,19 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     </td>
     <td>
         <b>Protectrix Explosion [955000010]</b><br><br>
-        ● <code>☠️ Destruction</code>: [Field] Destroys 1 Summoned monster.<br>
-        ● <code>🌪 Spell/Trap</code>: [Grave] Destroys 1 Spell/Trap card.<br>
+        <ul>
+            <li>
+                <code>☠️ Monster Removal</code>:<br>
+                [Field Activation] When your opponent Special Summons a monster(s): Negate the effects of 1 of those monsters, and if you do, destroy it.
+            </li>
+            <li>
+                <code>☠️ Spell/Trap Removal</code>:<br>
+                [Grave Activation] If this card is sent from the Deck to the GY: You can target 1 Spell or Trap Card your opponent controls; destroy that target.
+            </li>
+        </ul>
     </td>
     <td>
-        2x
+        2-3x
     </td>
 </tr>
 <tr>
@@ -220,8 +270,16 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     </td>
     <td>
         <b>Protectrix Rampage [955000011]</b><br><br>
-        ● <code>☠️ Destruction</code>: [Field] Destroys up to 2 Attacking monsters.<br>
-        ● <code>☠️ Destruction</code>: [Grave] Destroys 1 card on each side of the field.<br>
+        <ul>
+            <li>
+                <code>☠️ Destruction</code>:<br>
+                [Field Activation] During the Main Phase, if a face-up "Protectrix" monster(s) you control leaves the field by an opponent's card effect: Destroy up to 2 cards your opponent controls.
+            </li>
+            <li>
+                <code>☠️ Destruction</code>:<br>
+                [Grave Activation] If this card is sent from the Deck to the GY: You can target 1 face-up "Protectrix" card you control and 1 other card on the field; destroy them.
+            </li>
+        </ul>
     </td>
     <td>
         1-2x
@@ -233,8 +291,16 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     </td>
     <td>
         <b>Protectrix Thunder Strike [955000012]</b><br><br>
-        ● <code>🚫 Negate</code>: [Field] Negate the effects of a monsters, also its ATK becomes 0.<br>
-        ● <code>♻️ Recycle</code>: [Grave] Shuffle 3 "Protectrix" cards to your Deck, then draw 1 card.<br>
+        <ul>
+            <li>
+                <code>🚫 Monster Negate</code>:<br>
+                [Field Activation] Target 1 face-up Effect Monster your opponent controls; that face-up monster your opponent controls has its effects negated, also its ATK becomes 0.
+            </li>
+            <li>
+                <code>♻️ Recovery</code>:<br>
+                [Grave Activation] If this card is in your GY, except the turn it was sent there: You can banish it, then target 3 "Protectrix" cards in your GY; shuffle them into your Deck, then draw 1 card.
+            </li>
+        </ul>
     </td>
     <td>
         2-3x
@@ -246,11 +312,19 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     </td>
     <td>
         <b>Protectrix Emergency Call [955000013]</b><br><br>
-        ● <code>🧩 Combo</code>: [Field] Special Summon 1 "Protectrix" Fusion monster, but destroy it during the End Phase.<br>
-        ● <code>🔰 Protection</code>: [Grave] You can banish this card to prevent a destruction.<br>
+        <ul>
+            <li>
+                <code>🧩 Special Summon</code>:<br>
+                [Field Activation] During the Main Phase: You can Fusion Summon 1 "Protectrix" Fusion Monster form your Extra Deck, by banishing Fusion Materials mentioned on it from your field or GY.
+            </li>
+            <li>
+                <code>🔰 Protection</code>:<br>
+                [Grave Activation] If a "Protectrix" monster you control would be destroyed by battle or card effect, you can banish this card from your GY instead.
+            </li>
+        </ul>
     </td>
     <td>
-        2x
+        1-2x
     </td>
 </tr>
 <tr>
@@ -259,11 +333,19 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     </td>
     <td>
         <b>Protectrix Reincarnation [955000020]</b><br><br>
-        ● <code>⚰️ Revival</code>: [Field] Special Summon 1 "Protectrix" monster from your GY.<br>
-        ● <code>♻️ Recycle</code>: [Grave] Recycles 2 banished "Protectrix" Trap cards.<br>
+        <ul>
+            <li>
+                <code>⚰️ Revival</code>:<br>
+                [Field Activation] Special Summon 1 "Protectrix" monster from your GY.
+            </li>
+            <li>
+                <code>♻️ Recovery</code>:<br>
+                [Grave Activation] If this card is sent from the Deck to the GY: You can add 1 "Protectrix" monster from your GY to your hand.
+            </li>
+        </ul>
     </td>
     <td>
-        1x
+        1-2x
     </td>
 </tr>
 <tr>
@@ -272,11 +354,40 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     </td>
     <td>
         <b>Protectrix Wrath [955000022]</b><br><br>
-        ● <code>Piercing Damage</code>: [Field] This turn all "Protectrix" monsters inflict piercing damage.<br>
-        ● <code>⚰️ Revival</code>: [Grave] Special Summons itself as an Level 4 "Protectrix" monster.<br>
+        <ul>
+            <li>
+                <code>Piercing Damage</code>:<br>
+                [Field Activation] This turn all "Protectrix" monsters inflict piercing damage.
+            </li>
+            <li>
+                <code>🧩 Special Summon</code>:<br>
+                [Grave Activation] If this card is sent from the Deck to the GY: Special Summon this card in Attack Position as an Effect Monster (Psychic/Water/Level 4/ATK 2000/DEF 0)
+            </li>
+        </ul>
     </td>
     <td>
         1-2x
+    </td>
+</tr>
+<tr>
+    <td>
+        <img src="https://github.com/lakevin/EdoProCustom/blob/main/pics/955000027.png" width=120px>
+    </td>
+    <td>
+        <b>Protectrix Secret Operation [955000027]</b><br><br>
+        <ul>
+            <li>
+                <code>🧩 Special Summon</code>:<br>
+                [Field Activation] Send 1 "Protectrix" Trap from your Deck to the GY; Special Summon 1 Level 7 "Protectrix" monster from your hand or Deck, also you cannot Special Summon monsters from the Extra Deck for the rest of this turn, except "Protectrix" monsters
+            </li>
+            <li>
+                <code>🔍 Searcher</code>:<br>
+                [Grave Activation] If this card is sent from the Deck to the GY: You can add 1 Level 4 or lower "Protectrix" monster from Deck to your hand.
+            </li>
+        </ul>
+    </td>
+    <td>
+        2-3x
     </td>
 </tr>
 </table>
@@ -302,8 +413,16 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     <td>
         <b>Protectrix Laserblade [955000006]</b><br><br>
         2 Level 4 "Protectrix" monsters<br>
-        ● <code>🧩 Combo</code>: Special Summons 1 Level 4 "Protectrix" monster from your Deck.<br>
-        ● <code>☠️ Monster Removal</code>: Banishes monsters that was destroyed by battle.<br>
+        <ul>
+            <li>
+                <code>🧩 Special Summon</code>:<br>
+                Special Summons 1 Level 4 "Protectrix" monster from your Deck.
+            </li>
+            <li>
+                <code>Battle Phase</code>:<br>
+                Banishes monsters that was destroyed by battle.
+            </li>
+        </ul>
     </td>
     <td>
         3x
@@ -316,8 +435,12 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     <td>
         <b>Protectrix Eagle Eye [955000005]</b><br><br>
         3 Level 4 "Protectrix" monsters<br>
-        ● <code>🧩 Combo</code>: Can be Special Summoned by using "Protectrix Laserblade" as material.<br>
-        ● <code>☠️ Destruction</code>+<code>⚡️ Quick Effect</code>: Can destroy any card on the field.<br>
+        <ul>
+            <li>
+                <code>☠️ Destruction</code>+<code>⚡️ Quick Effect</code>:<br>
+                You can target 1 card on the field; destroy it.
+            </li>
+        </ul>
     </td>
     <td>
         1-2x
@@ -330,11 +453,18 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     <td>
         <b>Protectrix CR-Suit Falcon [955000019]</b><br><br>
         2 Level 7 "Protectrix" monsters<br>
-        ● <code>🧩 Combo</code>: "Protectrix" Traps can be activated from your hand.<br>
-        ● <code>☠️ Removal</code>+<code>💣 Board-Breaker</code>: Non-target banishment for a card on the field, hand or GY.<br>
+        <ul>
+            <li>
+                "Protectrix" Traps can be activated from your hand.
+            </li>
+            <li>
+                <code>☠️ Removal</code>+<code>💣 Board-Breaker</code><br>
+                Non-target banishment for a card on the field, hand or GY.
+            </li>
+        </ul>
     </td>
     <td>
-        1-2x
+        1x
     </td>
 </tr>
 <tr>
@@ -344,11 +474,14 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     <td>
         <b>Protectrix CR-Suit Unicorn [955000024]</b><br><br>
         2 Level 7 "Protectrix" monsters<br>
-        ● <code>🧩 Combo</code>: "Protectrix" Traps can be activated from your hand.<br>
-        ● <code>🚫 Negate</code>+<code>⚡️ Quick Effect</code>: Omni Negate<br>
+        <ul>
+            <li>
+                <code>🚫 Omni Negate</code>+<code>⚡️ Quick Effect</code>
+            </li>
+        </ul>
     </td>
     <td>
-        1-2x
+        1x
     </td>
 </tr>
 <tr>
@@ -358,11 +491,19 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     <td>
         <b>Protectrix Wiretap [955000009]</b><br><br>
         2 "Protectrix" monsters<br>
-        ● <code>🧩 Combo</code>: Can use the effect of "Protectrix" Traps by sending them from the Deck to the GY.<br>
-        ● <code>♻️ Recycle</code>: Return 1 banished "Protectrix" Trap to your GY.<br>
+        <ul>
+            <li>
+                <code>🧩 Combo</code>:<br>
+                You can use the effect of a "Protectrix" Trap by sending it from the Deck to the GY.
+            </li>
+            <li>
+                <code>♻️ Recycle</code>:<br>
+                You can return 1 banished "Protectrix" Trap to your GY.
+            </li>
+        </ul>
     </td>
     <td>
-        1x
+        1-2x
     </td>
 </tr>
 <tr>
@@ -372,8 +513,16 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     <td>
         <b>Protectrix Sky Canon [955000016]</b><br><br>
         2 "Protectrix" monsters<br>
-        ● <code>Multi Attack</code>: This card can perform up to two attacks per Battle Phase.<br>
-        ● <code>♻️ Recycle</code>: It recycles banished Protectrix Trap cards.<br>
+        <ul>
+            <li>
+                <code>Multi Attack</code>:<br>
+                This card can perform up to two attacks per Battle Phase.
+            </li>
+            <li>
+                <code>♻️ Recycle</code>:<br>
+                You can target 1 banished "Protectrix" Trap Card; add it to your hand.
+            </li>
+        </ul>
     </td>
     <td>
         1x
@@ -386,8 +535,13 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     <td>
         <b>Protectrix Walkyria [955000017]</b><br><br>
         1 "Protectrix" monsters + 1 Psychic monster<br>
-        ● <code>⚰️ Revival</code>+<code>🧩 Combo</code>: Special Summon 1 "Protectrix" monster from your GY and change its Level to 7.<br>
-        (Can be used for a Xyz Summon.)
+        <ul>
+            <li>
+                <code>⚰️ Revival</code>+<code>🧩 Combo</code>:<br>
+                Special Summon 1 "Protectrix" monster from your GY and change its Level to 7<br>
+                (Can be used for a Xyz Summon.)
+            </li>
+        </ul>
     </td>
     <td>
         1-2x
@@ -400,8 +554,12 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     <td>
         <b>Protectrix Zerastia [955000018]</b><br><br>
         1 "Protectrix" Xyz monster + 1 Psychic-Type monster<br>
-        ● <code>☠️ Removal</code>+<code>♻️ Recycle</code>: Return 1 card on each side of the field to the hands.<br>
-        (Can be used for a Xyz Summon.)
+        <ul>
+            <li>
+                <code>☠️ Removal</code>+<code>♻️ Recycle</code>:<br>
+                Return 1 card on each side of the field to the hands.
+            </li>
+        </ul>
     </td>
     <td>
         1x
@@ -414,10 +572,24 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     <td>
         <b>Protectrix Stellaria [955000025]</b><br><br>
         1 "Protectrix" Xyz monster + 2 "Protectrix" monsters<br>
-        ● <code>🔰 Protection</code>: This card is unaffected by Spell Card effects.<br>
-        ● <code>☠️ Destruction</code>: 1 card on the field.<br>
-        ● <code>⚰️ Revival</code>: Special Summon 1 Level 4 or lower "Protectrix" monster from your GY.<br>
-        ● <code>🧩 Combo</code>: Send 1 "Protectrix" Trap from your Deck to your GY.<br>
+        <ul>
+            <li>
+                <code>🔰 Protection</code>:<br>
+                This card is unaffected by Spell Card effects.
+            </li>
+            <li>
+                <code>☠️ Destruction</code>:<br>
+                Destroy 1 card on the field.
+            </li>
+            <li>
+                <code>⚰️ Revival</code>:<br>
+                Special Summon 1 Level 4 or lower "Protectrix" monster from your GY.
+            </li>
+            <li>
+                <code>🧩 Combo</code>:<br>
+                Send 1 "Protectrix" Trap from your Deck to your GY.
+            </li>
+        </ul>
     </td>
     <td>
         1x
@@ -445,7 +617,7 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
     </td>
     <td>
         <b>Emergency Teleport [67723438]</b><br><br>
-        ● <code>🚀 Starter</code>+<code>🧩 Combo</code>: Consistency card to get "Claymore" or "Greatsword" easier on the board.<br>
+        ● <code>🚀 Starter</code>+<code>🧩 Combo</code>: Consistency card to get "Claymore" or "Ghost Ogre & Snow Rabbit" easier on the board.<br>
     </td>
     <td>
         3x
@@ -505,11 +677,17 @@ The **Protectrix** archetype is centered on milling Trap Cards from the player's
 
 ## Strategy
 
-The main starters of this deck are "Protectrix Claymore" and "Protectrix Greatsword", which can also be searched by "Emergancy Teleport" and/or "Protectrix Grand Operation". When you **Going First** then "Protectrix Wrath" can be a good target to mill, because it is an extender and helps to Xyz Summon into "Protectrix Laserblade". When **Going Second** then "Protectrix Rampage" or "Protectrix Emergancy Call" can be milled to destroy 1 of your opponent's cards or get a destruction protection.
+The main starters of this deck are "Protectrix Claymore" and "Protectrix Greatsword", which can also be searched by "Emergancy Teleport" and/or "Protectrix Grand Operation". Both cards can mill **Protectrix Traps** and trigger their graveyard effects. 
 
-Another core card is "Protectrix Spear", that searches for any "Protectrix" Spell Card especially "Protectrix Wing Transforamtion", which is the Fusion card of this deck. The best Fusion Monster to summon depends on the situation. If it is possible to summon "Protectrix Stellaria", then it is the best monster you can summon. Otherwise, you can summon "Protectrix Zerastia" as this card is hard to destroy and can also interrupt your opponent. "Protectrix Walkyria" is also an option to perform a Rank 7 Xyz Summon afterwards.
+When **Going First** then "Protectrix Wrath" or "Protectrix Secret Operation" can be a good target to mill, because both card Special Summon an additional monster and helps to Xyz Summon into "Protectrix Laserblade". If you Summoned "Protectrix Laserblade", then you can go for some further combos (e. g. you can Special Summon "Protectrix Spear" to have access to the Fusion-related engine of this archetype).
 
-<i>Note: After the board has been set up, "Protectrix Eagleeye" can be overlayed on "Protectrix Laserblade".</i>
+When **Going Second** then you can also send a copy of "Protectrix Rampage" or "Protectrix Emergancy Call" to the GY. The first card mentioned can destroy 1 card on each field and can trigger "Protectrix Claymore's" 2nd effect, that allows to Special Summon 1 Level 4 "Protectrix" monster from your Deck. The second card mentioned can help you if your opponent has destruction effects, because it has a destruction protection effect.
+
+"Protectrix Spear" is a important core card in your Main Deck, that searches for any "Protectrix" Spell Card especially "Protectrix Wing Transforamtion", which is the Fusion Spell of this archetype. The main targets to Fusion Summon are "Protectrix Stellaria" and "Protectrix Zerastia". Both monsters have high stats and the possibility to interrupt your opponent. You can also Fusion Summon "Protectrix Walkyria" which can perform Rank 7 Xyz Summon very easily, but it requires targets in the GY.
+
+Currently there are two Rank 7 Xyz Monsters. "Protectrix CR-Suit Unicorn" is an Omni Negate. "Protectrix CR-Suit Falcon" has a Non-target removal effect for different locations (field, hand or GY).
+
+“Protectrix Laserblade” is a Rank 4 Xyz Monster that can destroy 1 card on the field as a Quick Effect. It can be Summoned by overlaying it on top of “Protectrix Laserblade”. Don't miss the chance to get an additional interruption.
 
 <br>
 
@@ -1448,4 +1626,17 @@ Another core card is "Protectrix Spear", that searches for any "Protectrix" Spel
 <br>
 
 ## Example Decks
+### Protectrix
+<details>
+<summary>YDKE Import Code</summary>
+ydke://3iTsOMgk7DjIJOw4yCTsOMMk7DjDJOw41yTsONck7DjXJOw4wiTsOMck7DhS94oDUveKA8Ek7DjBJOw4wSTsOM4k7DjOJOw4ziTsOM8k7DiuYAkErmAJBK5gCQTVJOw41STsOO3pYDbt6WA2yiTsOMok7DjLJOw4yyTsOMwk7DjMJOw4zCTsONQk7DjWJOw42yTsONsk7DjNJOw4zSTsOA==!0iTsONkk7DjRJOw40STsONAk7DjTJOw42CTsOMYk7DjGJOw4ic7AA8Uk7DjKGr8BySTsOMkk7DjrK/8C!1xqfAdcanwE1B4MCNQeDAjUHgwKvI94AryPeAK8j3gBDvt0AQ77dAPvcFAE+pHEBYHT3BGB09wRREIMD!
+</details>
 <img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/protectrix-deck-example-1.png">
+
+
+### Protectrix (+ Kashtira)
+<details>
+<summary>YDKE Import Code</summary>
+ydke://QT0SBEE9EgS6KPYBuij2Aboo9gHIJOw4yCTsOMMk7DjXJOw41yTsONck7DicTNsBxyTsOK8j3gCvI94AryPeAFL3igPBJOw4wSTsOC6iDQLOJOw4ziTsOM4k7DjPJOw4rmAJBK5gCQTMEUgEzBFIBNUk7DjVJOw46KoFAu3pYDbKJOw4yiTsOMsk7DjLJOw4zCTsOMwk7DjUJOw41iTsONsk7DjbJOw4zSTsOM0k7Dg=!0iTsONkk7DjRJOw40STsONAk7DjTJOw42CTsOLsqYgTGJOw4xiTsOInOwAPFJOw4yhq/Ackk7DjrK/8C!1xqfAdcanwE1B4MCNQeDAjUHgwJErQQFRK0EBUO+3QBDvt0A+9wUAT6kcQFgdPcEYHT3BGB09wRREIMD!
+</details>
+<img src="https://github.com/lakevin/EdoProCustom/blob/assets/assets/protectrix-deck-example-2.png">
